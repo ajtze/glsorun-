@@ -4,11 +4,11 @@ Static multi-file web app with PWA shell. Deploy the **contents of this folder**
 
 ## Files
 - `index.html` — app shell and pages
-- `assets/app.css` — styles
-- `assets/app.js` — existing tool logic and navigation
+- `app.css` — styles
+- `app.js` — existing tool logic and navigation
 - `manifest.webmanifest` — install metadata
 - `sw.js` — app-shell service worker
-- `icons/` — app icons
+- `icon.svg`, `icon-192.png`, `icon-512.png` — app icons
 
 ## Notes
 - Serve over HTTPS or localhost for service-worker/PWA support.
