@@ -357,18 +357,64 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
 .ntm{display:block;margin-top:4px;border:0;background:none;color:var(--muted);font:inherit;font-size:13px;padding:2px 0;cursor:pointer;text-decoration:underline}
 .ntx{flex:none;width:32px;height:32px;border:0;background:transparent;color:var(--muted);border-radius:10px;cursor:pointer;display:grid;place-items:center}.ntx svg{width:18px;height:18px}
 @media(prefers-reduced-motion:reduce){#menu,.nt{transition:opacity .01s}.nt{transform:none}.nt.pulse{animation:none}}
+:root,html[data-theme=light]{--bg:#fafafa;--text:#16181b;--muted:#6b7077;--accent:#16181b;--sh-dark:transparent;--sh-light:transparent;--ln:rgba(120,120,128,.26);--fill:rgba(120,120,128,.12)}
+html[data-theme=dark]{--bg:#141517;--text:#f2f3f4;--muted:#9a9fa6;--accent:#f2f3f4;--sh-dark:transparent;--sh-light:transparent;--ln:rgba(255,255,255,.18);--fill:rgba(255,255,255,.09)}
+body{font-family:Roboto,system-ui,-apple-system,'Noto Sans Devanagari',sans-serif}
+header.gl-top{position:sticky;top:0;z-index:100;background:var(--bg);box-shadow:none;border:0;border-radius:0;padding:8px 2px 10px;margin:0}
+.card,.tool{box-shadow:none;background:transparent;border-radius:0;padding:0 0 16px;margin-bottom:14px}.tbox{padding:2px}
+input[type=text],input[type=url],input[type=number],input[type=password],input[type=search],textarea,select{background:var(--fill)!important;border:1px solid transparent!important;box-shadow:none!important;border-radius:12px;color:var(--text)}
+.btn{background:var(--fill);box-shadow:none;border-radius:12px;color:var(--text);text-decoration:none;display:inline-block}.btn.primary{background:var(--text);color:var(--bg)}.btn.danger{color:var(--danger)}
+.drop{box-shadow:none;border:1.5px dashed var(--ln);border-radius:16px;background:transparent}.ico:empty{display:none}
+.thide{display:none!important}.none{color:var(--muted);padding:14px 2px}
+.ph h2{font-size:32px;letter-spacing:-.5px;margin:6px 0 14px}
+.srch{display:flex;align-items:center;gap:10px;background:var(--fill);border-radius:14px;padding:0 14px;margin-bottom:16px}.srch .gi{width:20px;height:20px;flex:none;color:var(--muted)}
+.srch input{border:0!important;background:transparent!important;flex:1;min-width:0;padding:14px 0;font-size:16px;outline:0}
+.srch.big{background:var(--bg);border:1px solid var(--ln);padding:6px 6px 6px 14px}.srch.big input{padding:10px 0}
+.askb{display:flex;gap:6px;align-items:center;background:var(--fill);padding:10px 12px;border-radius:11px;text-decoration:none;color:var(--text);font-size:14px;font-weight:500;white-space:nowrap}.askb .gi{width:18px;height:18px;color:var(--text)}
+.tnav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0 14px}.tnav::-webkit-scrollbar{display:none}
+.tnav a{flex:none;padding:10px 16px;border-radius:999px;background:var(--fill);color:var(--text);text-decoration:none;font-size:14px;white-space:nowrap}.tnav a.on{background:var(--text);color:var(--bg);font-weight:600}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px 16px;padding-top:6px}
+.ti{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--text);padding:8px 6px;border-radius:14px;-webkit-tap-highlight-color:transparent}.ti:active,.tr:active,.ccard:active{background:var(--fill)}
+.ti b{font-size:18px;font-weight:700}.ti span{font-size:14px;color:var(--muted)}.ti .gi{width:26px;height:26px;margin-bottom:6px}
+.tr{display:flex;justify-content:space-between;align-items:center;padding:15px 4px;color:var(--text);text-decoration:none;font-size:17px;font-weight:500;border-bottom:1px solid var(--ln)}.tr .gi{width:20px;height:20px;color:var(--muted)}
+.gh{margin:22px 4px 2px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tback a{display:inline-flex;gap:6px;align-items:center;color:var(--muted);text-decoration:none;padding:6px 0 14px}.tback .gi{width:20px;height:20px}
+.sec{font-size:20px;font-weight:700;margin:26px 2px 12px;display:flex;justify-content:space-between;align-items:baseline}.sec a{font-size:14px;font-weight:400;color:var(--muted);text-decoration:none;display:flex;gap:4px;align-items:center}.sec .gi{width:16px;height:16px}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ccard{position:relative;background:var(--fill);border-radius:22px;padding:18px 16px 16px;min-height:168px;text-decoration:none;color:var(--text);display:flex;flex-direction:column;gap:6px;transition:transform .15s}.ccard:active{transform:scale(.98)}
+.ccard>.gi{width:26px;height:26px}.ccard b{font-size:19px;margin-top:auto}.ccard span{font-size:14px;color:var(--muted)}.ccard i{position:absolute;right:14px;bottom:14px}.ccard i .gi{width:16px;height:16px}
+.dvh h2{font-size:22px}.dvh p{color:var(--muted);margin:4px 0 14px}.dvin{width:100%;min-height:200px;font-family:ui-monospace,Consolas,monospace;font-size:13px;padding:12px}.dvfn{margin-top:10px;width:100%;padding:12px}
+.seg2{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0}.dvout{margin-top:16px}.dr{display:flex;gap:10px;padding:8px 2px;font-size:14px;overflow-wrap:anywhere}
+.dr i{flex:none;width:8px;height:8px;border-radius:50%;margin-top:7px;background:var(--muted)}.s-ok i{background:var(--ok)}.s-warn i{background:var(--warn)}.s-fail i{background:var(--danger)}
+.dtx{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--fill);padding:14px;border-radius:12px;font-size:13px;max-height:360px;overflow:auto;margin:10px 0}
+article{line-height:1.65;max-width:70ch;overflow-wrap:anywhere}article h2{font-size:30px;margin:6px 0 8px}article h3{margin:20px 0 4px;font-size:16px}article details{border-bottom:1px solid var(--ln);padding:12px 0}article summary{cursor:pointer;font-weight:600}
+.mi .ch{margin-left:auto;width:18px;height:18px;color:var(--muted)}
+.argus-page{display:flex;flex-direction:column;height:calc(100dvh - 90px);min-height:420px}
+.argus-head{display:flex;align-items:center;gap:12px;padding:4px 0 12px;border-bottom:1px solid var(--ln);box-shadow:none;background:transparent}
+.argus-logo{width:44px;height:44px;border-radius:14px;background:var(--fill);display:grid;place-items:center}.argus-logo svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.argus-ttl{flex:1}.argus-ttl b{display:block;font-size:19px}.argus-ttl span{color:var(--muted);font-size:13px}
+.argus-log{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:14px 0;background:transparent;box-shadow:none}
+.argus-log:has(.argus-chips){justify-content:center}.argus-log:has(.argus-chips)>:first-child{font-size:32px;font-weight:700;text-align:center;background:transparent;box-shadow:none;padding:0 0 10px}
+.argus-chips{flex-direction:column;gap:0}.argus-chip{background:transparent!important;box-shadow:none!important;border-radius:0;text-align:left;font-size:17px;font-weight:500;padding:16px 4px;border-bottom:1px solid var(--ln)}
+.argus-ib,.argus-attach{width:42px;height:42px;border:0;background:transparent;box-shadow:none;color:var(--text);border-radius:12px;display:grid;place-items:center;cursor:pointer;padding:0}
+.argus-ib svg,.argus-attach svg,.argus-send svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.argus-form{display:flex;flex-wrap:wrap;align-items:center;gap:4px;border:1px solid var(--ln);border-radius:22px;padding:8px 10px;background:var(--bg);box-shadow:none}
+textarea.argus-in{flex:1 1 100%;order:-1;border:0!important;background:transparent!important;font-size:16px;padding:8px 6px;max-height:140px}
+.argus-send{margin-left:auto;width:42px;height:42px;border-radius:12px;border:0;background:var(--text);color:var(--bg);display:grid;place-items:center;cursor:pointer}
+.argus-note{font-size:12px;color:var(--muted);text-align:center;padding:8px 4px 0}
+.notep{font-size:13px;color:var(--muted);margin:0 0 12px}
+.argus-log:has(.argus-chips)>:first-child{align-self:stretch;text-align:center}.argus-log:has(.argus-chips)>:first-child *{text-align:center;font-size:inherit;font-weight:inherit}
 </style>
 </head>
 <body>
 
 <div class="wrap">
 
-<header class="gl-top"><a class="gl-brand" href="#/image" data-route="image"><svg class="gl-mark" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6L10 12L4 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="12" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>glsorun</span></a>
+<header class="gl-top"><a class="gl-brand" href="#/home" data-route="home"><svg class="gl-mark" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6L10 12L4 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="12" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>glsorun</span></a>
 <button class="gl-burger" id="menuOpen" type="button" aria-label="Open menu" aria-haspopup="dialog" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h9"/></svg></button></header>
 <div id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden><div class="gl-sheet">
-<div class="gl-top"><a class="gl-brand" href="#/image" data-route="image"><svg class="gl-mark" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6L10 12L4 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="12" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>glsorun</span></a><button class="gl-burger" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<p class="mh">Navigation</p><nav><a class="mi" href="#/image" data-route="image"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M4 17l5-5 4 4 3-3 4 4"/></svg><span>Image Tools</span><em>Current</em></a><a class="mi" href="#/code" data-route="code"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/></svg><span>Developer</span><em>Current</em></a><a class="mi" href="#/osint" data-route="osint"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4.5 5 4.5 13 0 18-4.5-5-4.5-13 0-18"/></svg><span>OSINT Tools</span><em>Current</em></a><a class="mi" href="#/utils" data-route="utils"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7a4 4 0 015-4l-3 3 2 2 3-3a4 4 0 01-5 6l-8 9-3-3 9-8z"/></svg><span>Utilities</span><em>Current</em></a><a class="mi" href="#/argus" data-route="argus"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg><span>Ask Argus</span><em>Current</em></a></nav>
-<div class="msoc"><a href="https://github.com/ajtze" target="_blank" rel="noopener" aria-label="github"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12.02c0 5.05 3.28 9.33 7.83 10.84.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.19.69-3.86-1.36-3.86-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.42-2.69 5.39-5.25 5.67.41.36.78 1.05.78 2.11 0 1.53-.01 2.76-.01 3.13 0 .3.21.66.79.55A10.53 10.53 0 0 0 23.5 12c0-6.29-5.23-11.5-11.5-11.5Z"/></svg></a><a href="https://instagram.com/glsorun" target="_blank" rel="noopener" aria-label="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg></a><a href="https://whatsapp.com/channel/0029VbDJFr5DTkK3dxbi7F22" target="_blank" rel="noopener" aria-label="whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></div><p class="mf">glsorun · v2.0</p>
+<div class="gl-top"><a class="gl-brand" href="#/home" data-route="home"><svg class="gl-mark" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6L10 12L4 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="12" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>glsorun</span></a><button class="gl-burger" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<p class="mh">Navigation</p><nav><a class="mi" href="#/home" data-route="home"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Home</span><em>Current</em></a><a class="mi" href="#/tools" data-route="tools"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg><span>All Tools</span><em>Current</em></a><a class="mi" href="#/argus" data-route="argus"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg><span>Ask Argus</span><em>Current</em></a></nav><p class="mh">Information</p><nav><a class="mi" href="#/about" data-route="about"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.1"/></svg><span>About glsorun</span><svg class="gi ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="mi" href="#/privacy" data-route="privacy"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM9 12l2 2 4-4"/></svg><span>Privacy Policy</span><svg class="gi ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="mi" href="#/terms" data-route="terms"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg><span>Terms & Conditions</span><svg class="gi ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="mi" href="#/support" data-route="support"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 113.5 2.3c-.8.4-1 1-1 1.7M12 17v.1"/></svg><span>Support</span><svg class="gi ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></nav><div class="msoc"><a href="https://github.com/ajtze" target="_blank" rel="noopener" aria-label="github"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12.02c0 5.05 3.28 9.33 7.83 10.84.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.19.69-3.86-1.36-3.86-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.42-2.69 5.39-5.25 5.67.41.36.78 1.05.78 2.11 0 1.53-.01 2.76-.01 3.13 0 .3.21.66.79.55A10.53 10.53 0 0 0 23.5 12c0-6.29-5.23-11.5-11.5-11.5Z"/></svg></a><a href="https://instagram.com/glsorun" target="_blank" rel="noopener" aria-label="instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg></a><a href="https://whatsapp.com/channel/0029VbDJFr5DTkK3dxbi7F22" target="_blank" rel="noopener" aria-label="whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></div><p class="mf">glsorun · v2.0</p>
 <p class="mh">Appearance</p><div class="seg" id="themeSeg" role="group" aria-label="Theme"><button type="button" data-t="light">Light</button><button type="button" data-t="dark">Dark</button><button type="button" data-t="system">System</button></div>
 </div></div>
 
@@ -376,16 +422,22 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
 <!-- ============================================================
      PANEL 1 — IMAGE
 ============================================================ -->
+<section id="panel-home" class="panel"></section>
+<section id="panel-tools" class="panel"><div class="ph"><h2>All Tools</h2></div><div id="all"></div></section>
+<section id="panel-about" class="panel"><article><h2>About glsorun</h2><p>glsorun brings image tools, a code editor and developer tools, public-information research tools, everyday utilities and the Argus assistant into one simple place.</p><p>Some tools run entirely in your browser. Others use third-party services, which the Privacy Policy lists.</p></article></section>
+<section id="panel-privacy" class="panel"><article><h2>Privacy Policy</h2><p>Operator: glsorun, Jodhpur, Rajasthan, India. Last updated: 17 December 2026.</p><h3>Scope</h3><p>This policy covers the glsorun website and is written with reference to Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023, as their provisions apply.</p><h3>Information we handle</h3><p>Image, video and general utility tools are designed to process files in your browser. Online tools and Argus send what you enter to the services below. Those services and our host receive your IP address and request details. If you email us, we receive your address and message.</p><h3>Use and consent</h3><p>We use information only to run the feature you choose, deliver the site and answer requests. You may stop using a feature or write to us to withdraw consent. This does not undo earlier processing.</p><h3>Third-party services</h3><p><b>Hosting:</b> GitHub Pages (visit logs).<br><b>Argus:</b> Puter and its AI providers (messages, recent chat history, images and file text).<br><b>Lookups:</b> ipwho.is (IP address), Cloudflare (DNS and speed test), rdap.org and registries, crt.sh (domains), allorigins.win (web address).<br><b>Username tools:</b> GitHub, GitLab, Reddit, Dev.to, Codeberg, Chess.com, Lichess, Keybase, Hacker News, Wikipedia, npm, Roblox and others (username); Google (site icons).<br><b>Photo map:</b> OpenStreetMap (map areas, which can indicate where photos were taken).<br><b>Libraries:</b> cdnjs, jsDelivr, unpkg, Puter.<br>Outside links receive what the link contains, which may include an email, phone number or image address. Each service applies its own policy.</p><h3>Browser storage</h3><p>Your theme and acceptance of the Terms are saved in your browser, and site files may be cached for offline use. Clearing site data removes them. Our code has no advertising or analytics trackers; third parties may use their own storage.</p><h3>Retention and security</h3><p>We keep no database of tool inputs. Emails are kept only as long as needed for your request or legal duties. No internet service is completely secure. Do not send passwords, OTPs, identity numbers or financial details to Argus.</p><h3>Outside India</h3><p>Third-party services may process data outside India.</p><h3>Your rights</h3><p>Subject to applicable law, you may request access, correction or erasure, withdraw consent, nominate another person or raise a grievance. For data held by a third party, you may also need to contact it.</p><h3>Children</h3><p>The site is for people aged 18 or older. We do not knowingly collect children’s data. A parent or guardian may contact us.</p><h3>Changes and grievances</h3><p>We may update this policy and its date. Write to <a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a>. We aim to respond within 30 days.</p></article></section>
+<section id="panel-terms" class="panel"><article><h2>Terms &amp; Conditions</h2><p>Operator: glsorun, Jodhpur, Rajasthan, India. Last updated: 17 December 2026.</p><h3>Acceptance and eligibility</h3><p>By using the site you agree to these Terms. You must be at least 18 and able to enter a contract. If you do not agree, do not use the site.</p><h3>Services</h3><p>Image, code, OSINT and utility tools and an AI assistant. Features may change or become unavailable.</p><h3>Acceptable use</h3><p>Use the site only lawfully. Do not stalk, harass, threaten, dox, profile or impersonate anyone; access accounts or systems without permission; collect or publish personal data without a lawful basis; hide unlawful content or malware; use results to decide on employment, credit, housing or insurance; or disrupt the site or third-party services.</p><h3>Your responsibilities</h3><p>You must have the right to search or process other people’s information, and you are responsible for how you use results. Keep backups of your files.</p><h3>AI and accuracy</h3><p>Results may be incomplete or wrong. A matching username does not prove identity. The AI image detector gives hints only. Argus can make mistakes. Metadata removal and hiding or encryption features are not guaranteed complete or secure. Nothing here is professional advice.</p><h3>Third parties and ownership</h3><p>We do not control outside services. The glsorun name, design and original content belong to the operator; third-party material keeps its own licences. You keep rights in your files and code.</p><h3>Disclaimer and liability</h3><p>The site is provided “as is” and “as available”, without warranties, to the extent permitted by law. We are not liable for indirect loss, data loss, or loss from relying on results or third parties. Nothing limits rights or liability that cannot legally be limited.</p><h3>Indemnity</h3><p>To the extent permitted by law, you agree to compensate us for claims and reasonable costs caused by your unlawful use or breach.</p><h3>Suspension and changes</h3><p>We may restrict features to prevent misuse and may update these Terms. You may stop using the site at any time.</p><h3>Governing law</h3><p>Indian law applies. Contact us first so we can try to resolve a dispute within 30 days. Otherwise courts at Jodhpur, Rajasthan have jurisdiction, subject to your mandatory legal rights.</p><h3>Contact</h3><p><a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a></p></article></section>
+<section id="panel-support" class="panel"><article><h2>Support</h2><p>Email us at <a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a>. We aim to reply within 30 days.</p><h3>Frequently asked questions</h3><details><summary>A tool is not working</summary><p>Reload the page, check your internet connection, and try a different browser. If it still fails, send us a problem report.</p></details><details><summary>Are my files uploaded?</summary><p>Image, code and utility tools work in your browser. Argus and some lookup tools send what you enter to other services. See the <a href="#/privacy">Privacy Policy</a>.</p></details><details><summary>Is my Argus chat saved?</summary><p>No. Chats are not stored by glsorun and are cleared when you start a new chat or close the page.</p></details><details><summary>Can I use the tools on any person?</summary><p>Use them lawfully and only with the right to do so. See the <a href="#/terms">Terms</a>.</p></details><h3>Report a problem</h3><p><a class="btn primary" href="mailto:glsorun.support@gmail.com?subject=Problem%20report&amp;body=Tool%3A%0AWhat%20happened%3A%0ADevice%20and%20browser%3A%0A">Send a problem report</a></p><p>Please do not include passwords or OTPs.</p></article></section>
 <section id="panel-image" class="panel active">
 
   <!-- Metadata Cleaner -->
   <div class="card">
     <div class="card-head">
-      <h2>📤 Image Metadata Cleaner</h2>
-      <span class="hint">JPEG • PNG • WEBP • HEIC — 100% local</span>
+      <h2>Image Metadata Cleaner</h2>
+      <span class="hint">JPEG • PNG • WEBP — processed in your browser</span>
     </div>
     <div class="drop" id="dropZone">
-      <span class="ico">🖼️</span>
+      <span class="ico"></span>
       <h3>Drop an image here or click to select</h3>
       <p>Your file never leaves this device</p>
     </div>
@@ -395,16 +447,16 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   <div id="metaResult"></div>
 
   <div class="card" id="cleanCard" style="display:none">
-    <div class="card-head"><h2>🧹 Remove Metadata</h2></div>
+    <div class="card-head"><h2>Remove Metadata</h2></div>
     <div class="grid2">
       <div>
         <div class="field">
           <label>Output Format</label>
           <select id="cleanMode">
-            <option value="lossless">🔒 Lossless JPEG Strip (JPEG only)</option>
-            <option value="image/jpeg">🖼️ JPEG (Re-encode)</option>
-            <option value="image/png">🖼️ PNG (Lossless)</option>
-            <option value="image/webp">🖼️ WEBP (Smaller)</option>
+            <option value="lossless">Lossless JPEG Strip (JPEG only)</option>
+            <option value="image/jpeg">JPEG (Re-encode)</option>
+            <option value="image/png">PNG (Lossless)</option>
+            <option value="image/webp">WEBP (Smaller)</option>
           </select>
         </div>
         <div class="field" id="qualityField">
@@ -412,8 +464,8 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
           <input type="range" id="quality" min="30" max="100" value="92" style="width:100%">
         </div>
         <div class="row">
-          <button class="btn primary" id="btnClean">🧹 Remove Metadata</button>
-          <button class="btn" id="btnDownloadClean" disabled>⬇️ Download Clean Image</button>
+          <button class="btn primary" id="btnClean">Remove Metadata</button>
+          <button class="btn" id="btnDownloadClean" disabled>Download Clean Image</button>
         </div>
       </div>
       <div>
@@ -431,11 +483,11 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   <!-- Image Compressor -->
   <div class="card">
     <div class="card-head">
-      <h2>🗜️ Image Compressor</h2>
-      <span class="hint">Reduce file size — 100% local</span>
+      <h2>Image Compressor</h2>
+      <span class="hint">Reduce file size — processed in your browser</span>
     </div>
     <div class="drop" id="compDrop">
-      <span class="ico">📦</span>
+      <span class="ico"></span>
       <h3>Drop image to compress</h3>
       <p>JPG • PNG • WEBP</p>
     </div>
@@ -445,8 +497,8 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
       <input type="range" id="compQ" min="10" max="100" value="70" style="width:100%">
     </div>
     <div class="row">
-      <button class="btn primary" id="compBtn" disabled>🗜️ Compress</button>
-      <button class="btn" id="compDownload" disabled>⬇️ Download</button>
+      <button class="btn primary" id="compBtn" disabled>Compress</button>
+      <button class="btn" id="compDownload" disabled>Download</button>
     </div>
     <div class="stats" style="margin-top:14px">
       <div class="stat"><div class="k">Original</div><div class="v" id="compBefore">—</div></div>
@@ -458,11 +510,11 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   <!-- Exif Timeline Map -->
   <div class="card">
     <div class="card-head">
-      <h2>🗺️ EXIF Photo Timeline Map</h2>
+      <h2>EXIF Photo Timeline Map</h2>
       <span class="hint">Multiple photos → GPS pins on map</span>
     </div>
     <div class="drop" id="mapDrop">
-      <span class="ico">📍</span>
+      <span class="ico"></span>
       <h3>Drop multiple photos here</h3>
       <p>Photos with GPS will appear on the map</p>
     </div>
@@ -474,11 +526,11 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   <!-- Video Metadata -->
   <div class="card">
     <div class="card-head">
-      <h2>🎥 Video Metadata Extractor</h2>
+      <h2>Video Metadata Extractor</h2>
       <span class="hint">MP4 • WEBM • MOV</span>
     </div>
     <div class="drop" id="vidDrop">
-      <span class="ico">🎥</span>
+      <span class="ico"></span>
       <h3>Drop a video here</h3>
       <p>Duration, codec, resolution, size</p>
     </div>
@@ -490,35 +542,35 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   <!-- Steganography -->
   <div class="card">
     <div class="card-head">
-      <h2>🔐 Image Steganography</h2>
+      <h2>Image Steganography</h2>
       <span class="hint">Hide secret text inside any image</span>
     </div>
 
     <div class="stego-modes">
       <div class="stego-mode active" data-mode="secure">
-        <span class="ico">🔒</span>
+        <span class="ico"></span>
         <div class="ttl">Secure Mode</div>
         <div class="desc">Only glsorun can decode</div>
       </div>
       <div class="stego-mode" data-mode="open">
-        <span class="ico">📝</span>
+        <span class="ico"></span>
         <div class="ttl">Open Mode</div>
         <div class="desc">Any metadata reader can decode</div>
       </div>
     </div>
 
     <div class="hint" id="stegoNote" style="padding:10px 12px;border-radius:12px;line-height:1.6;background:rgba(91,124,250,.08);color:var(--accent);font-weight:600">
-      💡 Recommended: Secure Mode — Your text stays truly private
+      Recommended: Secure Mode — Your text stays truly private
     </div>
 
     <div class="stego-tabs" style="margin-top:14px">
-      <button class="stego-tab active" data-stego-tab="hide">🔒 Hide Text</button>
-      <button class="stego-tab" data-stego-tab="reveal">🔓 Reveal Text</button>
+      <button class="stego-tab active" data-stego-tab="hide">Hide Text</button>
+      <button class="stego-tab" data-stego-tab="reveal">Reveal Text</button>
     </div>
 
     <div id="stegoHide" style="display:block">
       <div class="drop" id="stegoDrop">
-        <span class="ico">📤</span>
+        <span class="ico"></span>
         <h3>Upload image (PNG recommended)</h3>
         <p>Text will be hidden inside</p>
       </div>
@@ -532,15 +584,15 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
         <input type="password" id="stegoPass" placeholder="Leave blank for no password">
       </div>
       <div class="row">
-        <button class="btn primary" id="stegoHideBtn" disabled>🔒 Hide Text</button>
-        <button class="btn" id="stegoHideDownload" disabled>⬇️ Download Image</button>
+        <button class="btn primary" id="stegoHideBtn" disabled>Hide Text</button>
+        <button class="btn" id="stegoHideDownload" disabled>Download Image</button>
       </div>
       <div class="out" id="stegoHideOut"></div>
     </div>
 
     <div id="stegoReveal" style="display:none">
       <div class="drop" id="stegoDropReveal">
-        <span class="ico">📥</span>
+        <span class="ico"></span>
         <h3>Upload image with hidden text</h3>
         <p>Text will be extracted</p>
       </div>
@@ -550,13 +602,13 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
         <input type="password" id="stegoRevealPass" placeholder="Leave blank if no password">
       </div>
       <div class="row">
-        <button class="btn primary" id="stegoRevealBtn" disabled>🔓 Reveal Text</button>
+        <button class="btn primary" id="stegoRevealBtn" disabled>Reveal Text</button>
       </div>
       <div class="out" id="stegoRevealOut"></div>
     </div>
 
     <div class="hint" style="margin-top:12px;line-height:1.6;font-size:11px">
-      ⚠️ For lawful & educational use only. Don't hide illegal content.
+      For lawful & educational use only. Don't hide illegal content.
     </div>
   </div>
 
@@ -568,22 +620,22 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
 <section id="panel-code" class="panel">
   <div class="grid2">
     <div class="card">
-      <div class="card-head"><h2>💻 Code Editor</h2><span class="hint">HTML / CSS / JS</span></div>
+      <div class="card-head"><h2>Code Editor</h2><span class="hint">HTML / CSS / JS</span></div>
       <textarea id="codeInput" spellcheck="false" placeholder="Write or paste your HTML code here…"></textarea>
       <div class="row">
-        <button class="btn primary" id="btnRun">▶️ Run</button>
-        <button class="btn" id="btnSample">✨ Load Sample</button>
-        <button class="btn danger" id="btnClear">🗑️ Clear</button>
+        <button class="btn primary" id="btnRun">▶Run</button>
+        <button class="btn" id="btnSample">Load Sample</button>
+        <button class="btn danger" id="btnClear">Clear</button>
       </div>
     </div>
     <div class="card">
-      <div class="card-head"><h2>👁️ Live Preview</h2><span class="hint" id="previewStatus">Ready</span></div>
+      <div class="card-head"><h2>Live Preview</h2><span class="hint" id="previewStatus">Ready</span></div>
       <iframe id="preview" sandbox="allow-scripts allow-modals allow-forms allow-popups allow-pointer-lock"></iframe>
       <div class="row">
-        <button class="btn primary" data-dl="html">⬇️ HTML</button>
-        <button class="btn primary" data-dl="pdf">⬇️ PDF</button>
-        <button class="btn primary" data-dl="txt">⬇️ TXT</button>
-        <button class="btn primary" data-dl="zip">⬇️ ZIP</button>
+        <button class="btn primary" data-dl="html">HTML</button>
+        <button class="btn primary" data-dl="pdf">PDF</button>
+        <button class="btn primary" data-dl="txt">TXT</button>
+        <button class="btn primary" data-dl="zip">ZIP</button>
       </div>
     </div>
   </div>
@@ -594,22 +646,22 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
 ============================================================ -->
 <section id="panel-osint" class="panel">
 
-  <div class="tool-count">🔎 <span id="toolCountNum">15</span> OSINT tools available</div>
+  
   <input type="text" class="search-box" id="osintSearch" placeholder="Search tools… (dns, whois, username…)">
 
   <div id="osintTools">
 
   <div class="tool" data-tool="myip">
-    <h3>🛰️ My IP — Your Public Identity</h3>
+    <h3>My IP — Your Public Identity</h3>
     <div class="inrow">
-      <button class="btn primary" id="myIpBtn" style="flex:0 0 auto">🔎 Detect My IP</button>
+      <button class="btn primary" id="myIpBtn" style="flex:0 0 auto">Detect My IP</button>
       <span class="hint" style="flex:1 1 auto;align-self:center">Your public IP, ISP, approximate location</span>
     </div>
     <div class="out" id="myIpOut"></div>
   </div>
 
   <div class="tool" data-tool="ipdomain">
-    <h3>🌐 IP / Domain Lookup</h3>
+    <h3>IP / Domain Lookup</h3>
     <div class="inrow">
       <input type="text" id="ipInput" placeholder="8.8.8.8  or  example.com">
       <button class="btn primary" id="ipBtn" style="flex:0 0 auto">Check</button>
@@ -618,7 +670,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="dns">
-    <h3>📡 DNS Records</h3>
+    <h3>DNS Records</h3>
     <div class="inrow">
       <input type="text" id="dnsInput" placeholder="example.com">
       <select id="dnsType" style="flex:0 0 130px">
@@ -631,7 +683,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="whois">
-    <h3>📋 WHOIS / RDAP Domain Info</h3>
+    <h3>WHOIS / RDAP Domain Info</h3>
     <div class="inrow">
       <input type="text" id="whoisInput" placeholder="example.com">
       <button class="btn primary" id="whoisBtn" style="flex:0 0 auto">View</button>
@@ -640,7 +692,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="ssl">
-    <h3>🔐 SSL Certificate Info</h3>
+    <h3>SSL Certificate Info</h3>
     <div class="inrow">
       <input type="text" id="sslInput" placeholder="example.com">
       <button class="btn primary" id="sslBtn" style="flex:0 0 auto">Check</button>
@@ -649,7 +701,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="techdetect">
-    <h3>🧬 Technology Detector</h3>
+    <h3>Technology Detector</h3>
     <div class="inrow">
       <input type="text" id="techInput" placeholder="example.com">
       <button class="btn primary" id="techBtn" style="flex:0 0 auto">Detect</button>
@@ -658,7 +710,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="username">
-    <h3>👤 Username Scanner</h3>
+    <h3>Username Scanner</h3>
     <div class="inrow">
       <input type="text" id="unameInput" placeholder="username (without @)">
       <button class="btn primary" id="unameBtn" style="flex:0 0 auto">Scan →</button>
@@ -680,18 +732,18 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
     </div>
     <div id="unameResults"></div>
     <div class="row" id="unameActions" style="display:none">
-      <button class="btn primary" id="unameCsv">⬇️ CSV</button>
-      <button class="btn danger" id="unameReset">🗑️ Reset</button>
+      <button class="btn primary" id="unameCsv">CSV</button>
+      <button class="btn danger" id="unameReset">Reset</button>
     </div>
     <div class="uname-divider">Advanced — 700+ platforms</div>
     <div class="row" style="margin-top:0">
-      <button class="btn primary" id="unameAdvancedBtn">📂 Load Directory</button>
+      <button class="btn primary" id="unameAdvancedBtn">Load Directory</button>
     </div>
     <div id="unameAdvanced" style="margin-top:12px"></div>
   </div>
 
   <div class="tool" data-tool="email">
-    <h3>📧 Email Recon</h3>
+    <h3>Email Recon</h3>
     <div class="inrow">
       <input type="text" id="emailInput" placeholder="someone@example.com">
       <button class="btn primary" id="emailBtn" style="flex:0 0 auto">Check</button>
@@ -701,7 +753,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="phone">
-    <h3>📞 Phone Number Recon</h3>
+    <h3>Phone Number Recon</h3>
     <div class="inrow">
       <input type="text" id="phoneInput" placeholder="+91 98765 43210">
       <button class="btn primary" id="phoneBtn" style="flex:0 0 auto">Analyze</button>
@@ -711,7 +763,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="social">
-    <h3>🕵️ Social Profile Analyzer</h3>
+    <h3>Social Profile Analyzer</h3>
     <div class="inrow">
       <input type="text" id="socialInput" placeholder="username (GitHub, Reddit, etc.)">
       <button class="btn primary" id="socialBtn" style="flex:0 0 auto">Analyze</button>
@@ -721,7 +773,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="wayback">
-    <h3>🕰️ Wayback Machine</h3>
+    <h3>Wayback Machine</h3>
     <div class="inrow">
       <input type="text" id="wbInput" placeholder="example.com/page">
       <button class="btn primary" id="wbBtn" style="flex:0 0 auto">View</button>
@@ -730,7 +782,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="reverse">
-    <h3>🔍 Reverse Image Search</h3>
+    <h3>Reverse Image Search</h3>
     <div class="inrow">
       <input type="text" id="imgUrlInput" placeholder="https://example.com/photo.jpg">
       <button class="btn primary" id="imgUrlBtn" style="flex:0 0 auto">Generate</button>
@@ -739,14 +791,14 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="speed">
-    <h3>⚡ Internet Speed Test</h3>
+    <h3>Internet Speed Test</h3>
     <div class="inrow" style="margin-bottom:14px">
       <select id="speedSize" style="flex:1 1 200px">
         <option value="5">Quick — 5 MB</option>
         <option value="10" selected>Standard — 10 MB</option>
         <option value="25">Thorough — 25 MB</option>
       </select>
-      <button class="btn primary" id="speedBtn" style="flex:0 0 auto">▶️ Start</button>
+      <button class="btn primary" id="speedBtn" style="flex:0 0 auto">▶Start</button>
     </div>
     <div class="progress" id="speedProgress"><div class="bar" id="speedBar"></div></div>
     <div class="scan-meta" id="speedMeta" style="display:none">
@@ -761,13 +813,13 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool" data-tool="deepfake">
-    <h3>🎭 AI Image Detector (Deepfake Check)</h3>
+    <h3>AI Image Detector (Deepfake Check)</h3>
     <div class="hint" style="line-height:1.6;margin-bottom:12px">
       Basic heuristic check — analyzes image for AI-generation signals.
-      <br><span style="color:var(--warn);font-weight:600">⚠️ Not 100% accurate. For hints only.</span>
+      <br><span style="color:var(--warn);font-weight:600">Not 100% accurate. For hints only.</span>
     </div>
     <div class="drop" id="dfDrop">
-      <span class="ico">🎭</span>
+      <span class="ico"></span>
       <h3>Upload image to analyze</h3>
       <p>Local analysis — nothing uploaded</p>
     </div>
@@ -784,14 +836,14 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
 <section id="panel-utils" class="panel">
 
   <div class="tool">
-    <h3>#️⃣ Hash Generator</h3>
+    <h3>#⃣ Hash Generator</h3>
     <div class="field"><textarea id="hashInput" rows="3" placeholder="Type text here…"></textarea></div>
     <div class="row" style="margin-top:0"><button class="btn primary" id="hashBtn">Generate Hash</button></div>
     <div class="out" id="hashOut"></div>
   </div>
 
   <div class="tool">
-    <h3>🔐 Encoder / Decoder</h3>
+    <h3>Encoder / Decoder</h3>
     <div class="field"><textarea id="encInput" rows="3" placeholder="Text or encoded string…"></textarea></div>
     <div class="inrow" style="margin-bottom:12px">
       <select id="encMode">
@@ -807,7 +859,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
   </div>
 
   <div class="tool">
-    <h3>🔑 Password Generator</h3>
+    <h3>Password Generator</h3>
     <div class="field">
       <label>Length — <span id="pwLenVal">16</span></label>
       <input type="range" id="pwLen" min="4" max="64" value="16" style="width:100%">
@@ -823,16 +875,16 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
     <div class="pass-bar"><div class="fill" id="pwFill" style="width:0;background:var(--danger)"></div></div>
     <div class="hint" id="pwStrength" style="margin-top:8px;font-weight:700;color:var(--muted);text-align:center">—</div>
     <div class="row">
-      <button class="btn primary" id="pwGen">🔄 Generate</button>
-      <button class="btn" id="pwCopy">📋 Copy</button>
+      <button class="btn primary" id="pwGen">Generate</button>
+      <button class="btn" id="pwCopy">Copy</button>
     </div>
     <div class="hint" style="margin-top:12px;line-height:1.6;font-size:11px;text-align:center">
-      🔒 Generated locally in your browser. Nothing sent to any server.
+      Generated locally in your browser. Nothing sent to any server.
     </div>
   </div>
 
   <div class="tool">
-    <h3>📱 QR Code Generator</h3>
+    <h3>QR Code Generator</h3>
     <div class="field">
       <label>Text or URL</label>
       <textarea id="qrInput" rows="2" placeholder="https://glsorun.com"></textarea>
@@ -845,26 +897,26 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
         <option value="480">Large (480px)</option>
       </select>
     </div>
-    <div class="row"><button class="btn primary" id="qrGen">📱 Generate QR</button></div>
+    <div class="row"><button class="btn primary" id="qrGen">Generate QR</button></div>
     <div id="qrWrap" style="margin-top:14px;display:none;text-align:center">
       <canvas id="qrCanvas" style="border-radius:12px;background:#fff;padding:10px;box-shadow:inset 4px 4px 10px var(--sh-dark),inset -4px -4px 10px var(--sh-light)"></canvas>
-      <div class="row" style="justify-content:center"><button class="btn" id="qrDl">⬇️ Download</button></div>
+      <div class="row" style="justify-content:center"><button class="btn" id="qrDl">Download</button></div>
     </div>
   </div>
 
   <div class="tool">
-    <h3>🅱️ JSON Formatter / Validator</h3>
+    <h3>JSON Formatter / Validator</h3>
     <div class="field"><textarea id="jsonInput" rows="5" placeholder='{"hello": "world"}'></textarea></div>
     <div class="row">
-      <button class="btn primary" id="jsonFormat">✨ Format</button>
-      <button class="btn" id="jsonMinify">🗜️ Minify</button>
-      <button class="btn danger" id="jsonClear">🗑️ Clear</button>
+      <button class="btn primary" id="jsonFormat">Format</button>
+      <button class="btn" id="jsonMinify">Minify</button>
+      <button class="btn danger" id="jsonClear">Clear</button>
     </div>
     <div class="out" id="jsonOut"></div>
   </div>
 
   <div class="tool">
-    <h3>🎨 Color Picker & Converter</h3>
+    <h3>Color Picker & Converter</h3>
     <div class="field">
       <label>Pick a color</label>
       <input type="color" id="colorInput" value="#5b7cfa" style="width:100%;height:60px;border:0;border-radius:14px;cursor:pointer;box-shadow:inset 5px 5px 11px var(--sh-dark),inset -5px -5px 11px var(--sh-light)">
@@ -874,7 +926,7 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
       <div class="stat"><div class="k">RGB</div><div class="v" id="rgbVal">91, 124, 250</div></div>
       <div class="stat"><div class="k">HSL</div><div class="v" id="hslVal">—</div></div>
     </div>
-    <div class="row"><button class="btn primary" id="colorCopy">📋 Copy HEX</button></div>
+    <div class="row"><button class="btn primary" id="colorCopy">Copy HEX</button></div>
   </div>
 
 </section>
@@ -884,25 +936,13 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
 ============================================================ -->
 <section id="panel-argus" class="panel">
   <div class="argus-page">
-    <div class="argus-head">
-      <div class="argus-av">
-        <div class="argus-blob">
-          <div class="argus-water">
-            <div class="argus-wash"></div><div class="argus-wash"></div><div class="argus-wash"></div>
-            <div class="argus-core"></div><div class="argus-highlight"></div>
-          </div>
-        </div>
-      </div>
-      <div class="argus-ttl"><b>Argus</b><span>Toolkit Assistant</span></div>
-      <button class="argus-ib" id="argusPageClear" title="New chat">🧹</button>
-    </div>
+    <div class="argus-head"><div class="argus-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L12 4l8 16M8 14h8"/><circle cx="19" cy="5" r="1.2"/></svg></div><div class="argus-ttl"><b>Argus</b><span>AI Assistant</span></div><button class="argus-ib" id="argusPageClear" title="New chat" aria-label="New chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-6M18 3l3 3-9 9H9v-3z"/></svg></button></div>
     <div class="argus-log" id="argusPageLog" aria-live="polite"></div>
     <div class="argus-preview" id="argusPagePreview"></div>
     <div class="argus-form">
-      <button class="argus-attach" id="argusPageAttach" title="Attach image or file">📎</button>
-      <input type="file" id="argusPageFile" hidden accept="image/*,.txt,.json,.csv,.md,.log,.html,.xml">
-      <textarea id="argusPageIn" class="argus-in" rows="1" placeholder="Ask Argus anything…"></textarea>
-      <button class="argus-send" id="argusPageSend" title="Send">➤</button>
+      <button class="argus-attach" id="argusPageAttach" title="Attach a file" aria-label="Attach a file" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11l-8.5 8.5a5 5 0 01-7-7L13 4a3.5 3.5 0 015 5l-8.5 8.5a2 2 0 01-3-3L14 7"/></svg></button><button class="argus-attach" id="argusPageImg" title="Upload an image" aria-label="Upload an image" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M4 17l5-5 4 4 3-3 4 4"/></svg></button><input type="file" id="argusPageFile" hidden accept="image/*,.txt,.json,.csv,.md,.log,.html,.xml">
+      <textarea id="argusPageIn" class="argus-in" rows="1" placeholder="Message Argus..."></textarea>
+      <button class="argus-send" id="argusPageSend" title="Send" aria-label="Send" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
     </div>
     <div class="argus-note">Argus can make mistakes. Never share passwords, OTPs, or personal information. Images/files you send go to AI processing — don't share sensitive data.</div>
   </div>
@@ -918,8 +958,6 @@ header.gl-top,.gl-top{display:flex;align-items:center;justify-content:space-betw
 <script src="https://unpkg.com/libphonenumber-js@1.11.10/bundle/libphonenumber-js.min.js"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
-<script src="https://unpkg.com/qrcode@1.5.3/build/qrcode.min.js"></script>
-
 <script>
 /* ============ HELPERS ============ */
 const $ = (s, r=document) => r.querySelector(s);
@@ -940,19 +978,19 @@ function downloadBlob(blob, name){
 }
 
 /* ============ THEME + TABS + YEAR ============ */
-const PAGES=['image','code','osint','utils','argus'];
+const PAGES=['home','tools','image','code','osint','utils','argus','about','privacy','terms','support'];
 function showPage(name, push){
-  name=String(name||'').split('/')[0];
-  if(!PAGES.includes(name)) name='image';
+  const full=String(name||''); name=full.split('/')[0];
+  if(!PAGES.includes(name)) name='home';
   $$('.panel').forEach(p=>p.classList.remove('active'));
   const p=$('#panel-'+name); if(p) p.classList.add('active');
   $$('.tab').forEach(t=>t.classList.toggle('active', t.dataset.panel===name));
-  if(push!==false && location.hash!=='#/'+name) history.pushState(null,'','#/'+name);
+  if(push!==false && location.hash!=='#/'+full) history.pushState(null,'','#/'+full);
   window.scrollTo({top:0, behavior:'smooth'});
 }
 $$('.tab').forEach(t=>t.addEventListener('click', ()=>showPage(t.dataset.panel)));
-window.addEventListener('hashchange', ()=>{ const h=(location.hash||'#/image').replace('#/','')||'image'; showPage(h,false); });
-(function(){ const h=(location.hash||'#/image').replace('#/','')||'image'; showPage(h,false); })();
+window.addEventListener('hashchange', ()=>{ const h=(location.hash||'#/home').replace('#/','')||'home'; showPage(h,false); });
+(function(){ const h=(location.hash||'#/home').replace('#/','')||'home'; showPage(h,false); })();
 
 function applyTheme(mode){
   const dark=mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);
@@ -978,18 +1016,14 @@ document.addEventListener('click',e=>{ const a=e.target.closest('[data-route]');
   showPage(a.dataset.route); });
 const _showPage=showPage;
 showPage=function(n,p){ _showPage(n,p); const k=String(n||'').split('/')[0]; $$('#menu .mi').forEach(a=>{const on=a.dataset.route===k; a.classList.toggle('cur',on); if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');}); };
-showPage((location.hash||'#/image').replace('#/',''),false);
+showPage((location.hash||'#/home').replace('#/',''),false);
 /* ===== NOTIFICATIONS ===== */
 const TI={success:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',error:'<circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.1"/>',warning:'<path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.1"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5v.1"/>'};
 const TD={success:3000,info:3000,warning:4500,error:7000};
 const EMO=/^(?:[\u{1F000}-\u{1FAFF}\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200d]+\s*)+/u;
 function toast(msg,ms){
   msg=String(msg==null?'':msg); let type='info';
-  const lead=(msg.match(EMO)||[''])[0];
-  if(/\u274C/.test(lead)||/^(error|failed)/i.test(msg)) type='error';
-  else if(/\u26A0/.test(lead)) type='warning';
-  else if(/[\u2705\u2B07]|\u{1F4CB}|\u{1F5DC}|\u{1F4F1}/u.test(lead)) type='success';
-  const text=msg.replace(EMO,'').trim(); if(!text) return;
+  const mk=msg.match(/^\[(ok|err|warn)\]\s*/);type=mk?({ok:'success',err:'error',warn:'warning'})[mk[1]]:(/^(error|failed)/i.test(msg)?'error':'info');const text=msg.replace(/^\[(ok|err|warn)\]\s*/,'').replace(EMO,'').trim();if(!text) return;
   const box=$('#toasts'); const key=type+'|'+text;
   const dur=Math.max(ms||0,TD[type]);
   let el=[...box.children].find(c=>c.dataset.key===key);
@@ -1171,7 +1205,7 @@ fileInput.addEventListener('change',e=>{if(e.target.files[0]) handleFile(e.targe
 dropZone.addEventListener('drop',e=>{const f=e.dataTransfer.files[0];if(f) handleFile(f);});
 
 async function handleFile(file){
-  if(!file.type.startsWith('image/') && !/\.(jpe?g|png|webp|gif|bmp|heic)$/i.test(file.name)){toast('⚠️ Please select an image');return;}
+  if(!file.type.startsWith('image/') && !/\.(jpe?g|png|webp|gif|bmp|heic)$/i.test(file.name)){toast('[warn] Please select an image');return;}
   currentFile=file; cleanedBlob=null;
   $('#btnDownloadClean').disabled=true;
   $('#cleanStatus').textContent='Waiting…'; $('#cleanStatus').className='v';
@@ -1191,7 +1225,7 @@ async function handleFile(file){
 }
 function renderMetadata(file,hash,dims,exif,pngText){
   const groups=[];
-  groups.push({title:'📁 File Information', rows:[
+  groups.push({title:'File Information', rows:[
     ['Name',file.name],['Type',file.type||'Unknown'],
     ['Size',`${humanSize(file.size)} (${file.size.toLocaleString()} bytes)`],
     ['Modified',file.lastModified?new Date(file.lastModified).toLocaleString():'Unknown'],
@@ -1212,27 +1246,27 @@ function renderMetadata(file,hash,dims,exif,pngText){
     return String(v);
   };
   const ifdRows=Object.entries(exif.ifd0).map(([k,o])=>[k,fmt(k,o.val)]);
-  if(ifdRows.length) groups.push({title:'🏷️ General Tags',rows:ifdRows});
+  if(ifdRows.length) groups.push({title:'General Tags',rows:ifdRows});
   const exifRows=Object.entries(exif.exif).map(([k,o])=>[k,fmt(k,o.val)]);
-  if(exifRows.length) groups.push({title:'📷 Camera Info',rows:exifRows});
+  if(exifRows.length) groups.push({title:'Camera Info',rows:exifRows});
   const gpsRows=Object.entries(exif.gps).filter(([k])=>!['GPSLatitude','GPSLongitude'].includes(k)).map(([k,o])=>[k,fmt(k,o.val)]);
   if(exif.gpsRaw){
     const {lat,lon}=exif.gpsRaw;
-    gpsRows.unshift(['📍 Coordinates',`${lat.toFixed(6)}, ${lon.toFixed(6)}`]);
-    gpsRows.push(['🗺️ Map',`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=16/${lat}/${lon}`]);
+    gpsRows.unshift(['Coordinates',`${lat.toFixed(6)}, ${lon.toFixed(6)}`]);
+    gpsRows.push(['Map',`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=16/${lat}/${lon}`]);
   }
-  if(gpsRows.length) groups.push({title:'📍 GPS',rows:gpsRows});
-  if(pngText&&pngText.length) groups.push({title:'📝 PNG Text',rows:pngText.map(t=>[t.key,t.value])});
+  if(gpsRows.length) groups.push({title:'GPS',rows:gpsRows});
+  if(pngText&&pngText.length) groups.push({title:'PNG Text',rows:pngText.map(t=>[t.key,t.value])});
   const total=ifdRows.length+exifRows.length+gpsRows.length+(pngText?pngText.length:0);
   let html=`<div class="card">
-    <div class="card-head"><h2>📊 Metadata Report</h2><span class="hint">${total} tags</span></div>
+    <div class="card-head"><h2>Metadata Report</h2><span class="hint">${total} tags</span></div>
     <div class="stats">
       <div class="stat"><div class="k">Tags</div><div class="v ${total>0?'bad':'good'}">${total}</div></div>
-      <div class="stat"><div class="k">GPS</div><div class="v ${exif.gpsRaw?'bad':'good'}">${exif.gpsRaw?'Present ⚠️':'None ✅'}</div></div>
-      <div class="stat"><div class="k">Camera</div><div class="v ${exif.ifd0.Make||exif.ifd0.Model?'bad':'good'}">${exif.ifd0.Make||exif.ifd0.Model?'Present ⚠️':'None ✅'}</div></div>
-      <div class="stat"><div class="k">Timestamp</div><div class="v ${(exif.ifd0.DateTime||exif.exif.DateTimeOriginal)?'bad':'good'}">${(exif.ifd0.DateTime||exif.exif.DateTimeOriginal)?'Present ⚠️':'None ✅'}</div></div>
+      <div class="stat"><div class="k">GPS</div><div class="v ${exif.gpsRaw?'bad':'good'}">${exif.gpsRaw?'Present ':'None '}</div></div>
+      <div class="stat"><div class="k">Camera</div><div class="v ${exif.ifd0.Make||exif.ifd0.Model?'bad':'good'}">${exif.ifd0.Make||exif.ifd0.Model?'Present ':'None '}</div></div>
+      <div class="stat"><div class="k">Timestamp</div><div class="v ${(exif.ifd0.DateTime||exif.exif.DateTimeOriginal)?'bad':'good'}">${(exif.ifd0.DateTime||exif.exif.DateTimeOriginal)?'Present ':'None '}</div></div>
     </div></div>`;
-  if(!total) html+=`<div class="card"><div class="empty"><span class="ico">🎉</span><b style="color:var(--ok);font-size:15px">No metadata found!</b></div></div>`;
+  if(!total) html+=`<div class="card"><div class="empty"><span class="ico"></span><b style="color:var(--ok);font-size:15px">No metadata found!</b></div></div>`;
   groups.forEach(g=>{
     if(!g.rows.length) return;
     html+=`<div class="card">
@@ -1278,11 +1312,11 @@ $('#btnClean').addEventListener('click',async()=>{
     cleanedName=`${base}_clean.${ext}`;
     $('#sizeAfter').textContent=humanSize(blob.size);
     $('#btnDownloadClean').disabled=false;
-    status.textContent='Ready ✅'; status.className='v good';
-    toast('✅ Metadata removed');
-  }catch(e){ status.textContent='Error ✕'; status.className='v bad'; toast('❌ '+e.message, 3600); }
+    status.textContent='Ready '; status.className='v good';
+    toast('[ok] Metadata removed');
+  }catch(e){ status.textContent='Error ✕'; status.className='v bad'; toast('[err] '+e.message, 3600); }
 });
-$('#btnDownloadClean').addEventListener('click',()=>{ if(!cleanedBlob) return; downloadBlob(cleanedBlob, cleanedName); toast('⬇️ '+cleanedName); });
+$('#btnDownloadClean').addEventListener('click',()=>{ if(!cleanedBlob) return; downloadBlob(cleanedBlob, cleanedName); toast('[ok] '+cleanedName); });
 
 /* ============ IMAGE COMPRESSOR ============ */
 let compFile=null, compBlob=null;
@@ -1315,12 +1349,12 @@ $('#compBtn').addEventListener('click',async()=>{
   const saved=((compFile.size-blob.size)/compFile.size*100).toFixed(1);
   $('#compSaved').textContent=saved+'%';
   $('#compDownload').disabled=false;
-  toast('🗜️ Compressed — saved '+saved+'%');
+  toast('[ok] Compressed — saved '+saved+'%');
 });
 $('#compDownload').addEventListener('click',()=>{
   if(!compBlob) return;
   downloadBlob(compBlob, compFile.name.replace(/\.[^.]+$/,'')+'_compressed.jpg');
-  toast('⬇️ Downloaded');
+  toast('[ok] Downloaded');
 });
 
 /* ============ EXIF TIMELINE MAP ============ */
@@ -1348,16 +1382,16 @@ async function handleMapFiles(files){
     }
   }
   if(!photos.length){
-    out.innerHTML='<span class="err">❌ No GPS data found in any image.</span>';
+    out.innerHTML='<span class="err">No GPS data found in any image.</span>';
     $('#mapContainer').style.display='none';
     return;
   }
   let s='';
-  s+=`<span class="ok">✅ Found ${photos.length} photo(s) with GPS</span>\n\n`;
+  s+=`<span class="ok">Found ${photos.length} photo(s) with GPS</span>\n\n`;
   photos.forEach((p,i)=>{
     s+=`${i+1}. <span class="k">${escapeHtml(p.name)}</span>\n`;
-    s+=`   📍 ${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}\n`;
-    if(p.date) s+=`   🕐 ${escapeHtml(p.date)}\n`;
+    s+=`   ${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}\n`;
+    if(p.date) s+=`   ${escapeHtml(p.date)}\n`;
     s+='\n';
   });
   out.innerHTML=`<pre style="margin:0;white-space:pre-wrap;font:inherit">${s}</pre>`;
@@ -1405,7 +1439,7 @@ async function handleVideo(file){
     s+=kv('Last Modified', file.lastModified?new Date(file.lastModified).toLocaleString():'—')+'\n';
     out.innerHTML=`<pre style="margin:0;white-space:pre-wrap;font:inherit">${s}</pre>`;
   }catch(e){
-    out.innerHTML='<span class="err">❌ Could not read video.</span>';
+    out.innerHTML='<span class="err">Could not read video.</span>';
   }
 }
 function kv(k,v){ return `<span class="k">${escapeHtml(k)}:</span> ${escapeHtml(String(v))}`; }
@@ -1418,11 +1452,11 @@ $$('.stego-mode').forEach(el=>el.addEventListener('click',()=>{
   stegoMode=el.dataset.mode;
   const note=$('#stegoNote');
   if(stegoMode==='secure'){
-    note.textContent='💡 Recommended: Secure Mode — Your text stays truly private';
+    note.textContent='Recommended: Secure Mode — Your text stays truly private';
     note.style.color='var(--accent)';
     note.style.background='rgba(91,124,250,.08)';
   } else {
-    note.textContent='⚠️ Open Mode: Anyone with a metadata reader can see your text. Not for secrets.';
+    note.textContent='Open Mode: Anyone with a metadata reader can see your text. Not for secrets.';
     note.style.color='var(--warn)';
     note.style.background='rgba(201,146,46,.08)';
   }
@@ -1480,7 +1514,7 @@ stegoDrop.addEventListener('drop',e=>{e.preventDefault();stegoDrop.classList.rem
 $('#stegoHideBtn').addEventListener('click',async()=>{
   if(!stegoHideFile) return;
   const text=$('#stegoText').value;
-  if(!text){ toast('⚠️ Enter secret text'); return; }
+  if(!text){ toast('[warn] Enter secret text'); return; }
   const pass=$('#stegoPass').value;
   const out=$('#stegoHideOut');
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Hiding…';
@@ -1504,7 +1538,7 @@ $('#stegoHideBtn').addEventListener('click',async()=>{
       const fullText = header + xorEncrypt(text, pass) + '\0';
       const bits = textToBits(fullText);
       if(bits.length > data.length/3){
-        out.innerHTML='<span class="err">❌ Image too small to hide this text.</span>';
+        out.innerHTML='<span class="err">Image too small to hide this text.</span>';
         URL.revokeObjectURL(url);
         return;
       }
@@ -1522,7 +1556,7 @@ $('#stegoHideBtn').addEventListener('click',async()=>{
       const blob=await new Promise(res=>c.toBlob(res,'image/png'));
       stegoHideBlob=blob;
       $('#stegoHideDownload').disabled=false;
-      out.innerHTML=`<span class="ok">✅ Text hidden securely (${text.length} chars, password: ${pass?'yes':'no'})</span>\nPNG output — download required for LSB to work.`;
+      out.innerHTML=`<span class="ok">Text hidden securely (${text.length} chars, password: ${pass?'yes':'no'})</span>\nPNG output — download required for LSB to work.`;
     } else {
       // Open mode — embed in a PNG tEXt chunk
       // Use canvas + manual PNG injection would be complex; instead we store as PNG and embed text chunk
@@ -1533,11 +1567,11 @@ $('#stegoHideBtn').addEventListener('click',async()=>{
       const injected = injectPngText(buf, 'Comment', text);
       stegoHideBlob = new Blob([injected], {type:'image/png'});
       $('#stegoHideDownload').disabled=false;
-      out.innerHTML=`<span class="ok">✅ Text embedded in PNG metadata (Open Mode)</span>\nAny PNG text reader can extract it.`;
+      out.innerHTML=`<span class="ok">Text embedded in PNG metadata (Open Mode)</span>\nAny PNG text reader can extract it.`;
     }
     URL.revokeObjectURL(url);
   }catch(e){
-    out.innerHTML='<span class="err">❌ '+escapeHtml(e.message)+'</span>';
+    out.innerHTML='<span class="err">'+escapeHtml(e.message)+'</span>';
   }
 });
 
@@ -1575,7 +1609,7 @@ function crc32(u8){let c=0xFFFFFFFF;for(let i=0;i<u8.length;i++)c=CRC_TABLE[(c^u
 $('#stegoHideDownload').addEventListener('click',()=>{
   if(!stegoHideBlob) return;
   downloadBlob(stegoHideBlob, 'stego_'+Date.now()+'.png');
-  toast('⬇️ Image with hidden text');
+  toast('[ok] Image with hidden text');
 });
 
 // Reveal
@@ -1600,7 +1634,7 @@ $('#stegoRevealBtn').addEventListener('click',async()=>{
     if(png && png.length){
       const found=png.find(t=>t.key==='Comment');
       if(found){
-        out.innerHTML=`<span class="ok">✅ Found hidden text (Open Mode):</span>\n\n<span class="k">${escapeHtml(found.value)}</span>`;
+        out.innerHTML=`<span class="ok">Found hidden text (Open Mode):</span>\n\n<span class="k">${escapeHtml(found.value)}</span>`;
         return;
       }
     }
@@ -1643,19 +1677,19 @@ $('#stegoRevealBtn').addEventListener('click',async()=>{
       }
       const raw=new TextDecoder('latin1').decode(new Uint8Array(bytes));
       const decrypted=xorDecrypt(raw, pass);
-      out.innerHTML=`<span class="ok">✅ Found hidden text (Secure Mode):</span>\n\n<span class="k">${escapeHtml(decrypted)}</span>`;
+      out.innerHTML=`<span class="ok">Found hidden text (Secure Mode):</span>\n\n<span class="k">${escapeHtml(decrypted)}</span>`;
       URL.revokeObjectURL(url);
       return;
     }
     URL.revokeObjectURL(url);
   }catch(e){}
 
-  out.innerHTML='<span class="err">❌ No hidden text found. Try the other mode, or check password.</span>';
+  out.innerHTML='<span class="err">No hidden text found. Try the other mode, or check password.</span>';
 });
 
 /* ============ CODE EDITOR ============ */
 const codeInput=$('#codeInput'), preview=$('#preview');
-const SAMPLE=`<!DOCTYPE html><html><head><style>body{margin:0;height:100vh;display:grid;place-items:center;font-family:system-ui;background:linear-gradient(135deg,#5b7cfa,#9d7bfa);color:#fff}.c{background:rgba(255,255,255,.15);backdrop-filter:blur(12px);padding:44px 54px;border-radius:26px;text-align:center;border:1px solid rgba(255,255,255,.3)}h1{margin:0 0 12px;font-size:34px}p{margin:0;opacity:.9}button{margin-top:22px;padding:12px 26px;border:0;border-radius:12px;background:#fff;color:#5b7cfa;font-weight:700;cursor:pointer}</style></head><body><div class="c"><h1>Hello World 👋</h1><p>Live preview. Edit code.</p><button onclick="alert('Works! 🎉')">Click Me</button></div></body></html>`;
+const SAMPLE=`<!DOCTYPE html><html><head><style>body{margin:0;height:100vh;display:grid;place-items:center;font-family:system-ui;background:linear-gradient(135deg,#5b7cfa,#9d7bfa);color:#fff}.c{background:rgba(255,255,255,.15);backdrop-filter:blur(12px);padding:44px 54px;border-radius:26px;text-align:center;border:1px solid rgba(255,255,255,.3)}h1{margin:0 0 12px;font-size:34px}p{margin:0;opacity:.9}button{margin-top:22px;padding:12px 26px;border:0;border-radius:12px;background:#fff;color:#5b7cfa;font-weight:700;cursor:pointer}</style></head><body><div class="c"><h1>Hello World </h1><p>Live preview. Edit code.</p><button onclick="alert('Works! ')">Click Me</button></div></body></html>`;
 let previewTimer=null;
 function runPreview(){
   const code=codeInput.value;
@@ -1664,9 +1698,9 @@ function runPreview(){
   $('#previewStatus').textContent='Updated '+new Date().toLocaleTimeString();
 }
 codeInput.addEventListener('input',()=>{ $('#previewStatus').textContent='Typing…'; clearTimeout(previewTimer); previewTimer=setTimeout(runPreview,450); });
-$('#btnRun').addEventListener('click',()=>{runPreview();toast('▶️ Preview ran');});
+$('#btnRun').addEventListener('click',()=>{runPreview();toast('▶Preview ran');});
 $('#btnClear').addEventListener('click',()=>{codeInput.value='';runPreview();toast('Cleared');});
-$('#btnSample').addEventListener('click',()=>{codeInput.value=SAMPLE;runPreview();toast('✨ Sample loaded');});
+$('#btnSample').addEventListener('click',()=>{codeInput.value=SAMPLE;runPreview();toast('Sample loaded');});
 function parseUserCode(code){
   let styles='',scripts='',body=code;
   try{
@@ -1685,12 +1719,12 @@ function buildFullHtml(code){
 $$('[data-dl]').forEach(btn=>{
   btn.addEventListener('click', async()=>{
     const code=codeInput.value;
-    if(!code.trim()){toast('⚠️ Write code first');return;}
+    if(!code.trim()){toast('[warn] Write code first');return;}
     const type=btn.dataset.dl;
     const stamp=new Date().toISOString().slice(0,19).replace(/[:T]/g,'-');
     try{
-      if(type==='html'){ downloadBlob(new Blob([buildFullHtml(code)],{type:'text/html;charset=utf-8'}),`code-${stamp}.html`); toast('⬇️ HTML'); }
-      else if(type==='txt'){ downloadBlob(new Blob([code],{type:'text/plain;charset=utf-8'}),`code-${stamp}.txt`); toast('⬇️ TXT'); }
+      if(type==='html'){ downloadBlob(new Blob([buildFullHtml(code)],{type:'text/html;charset=utf-8'}),`code-${stamp}.html`); toast('[ok] HTML'); }
+      else if(type==='txt'){ downloadBlob(new Blob([code],{type:'text/plain;charset=utf-8'}),`code-${stamp}.txt`); toast('[ok] TXT'); }
       else if(type==='zip'){
         const enc=new TextEncoder();
         const parsed=parseUserCode(code);
@@ -1702,18 +1736,18 @@ $$('[data-dl]').forEach(btn=>{
         if(parsed.scripts) files.push({name:'script.js',data:enc.encode(parsed.scripts)});
         files.push({name:'README.txt',data:enc.encode(`GLSORUN Export\n${new Date().toLocaleString()}\n\nOpen index.html\n`)});
         downloadBlob(buildZip(files),`code-${stamp}.zip`);
-        toast('⬇️ ZIP ('+files.length+' files)');
+        toast('[ok] ZIP ('+files.length+' files)');
       }
       else if(type==='pdf'){ await exportPDF(code,stamp); }
-    }catch(err){ toast('❌ '+err.message, 3600); }
+    }catch(err){ toast('[err] '+err.message, 3600); }
   });
 });
 async function exportPDF(code,stamp){
   const parsed=parseUserCode(code);
   if(typeof html2pdf==='undefined'){
-    const w=window.open('','_blank'); if(!w){toast('❌ Popup blocked');return;}
+    const w=window.open('','_blank'); if(!w){toast('[err] Popup blocked');return;}
     w.document.write(buildFullHtml(code)); w.document.close();
-    setTimeout(()=>{w.focus();w.print();},600); toast('🖨️ Print dialog'); return;
+    setTimeout(()=>{w.focus();w.print();},600); toast('Print dialog'); return;
   }
   toast('⏳ Generating PDF…',5000);
   const h=document.createElement('div');
@@ -1722,8 +1756,8 @@ async function exportPDF(code,stamp){
   document.body.appendChild(h);
   try{
     await html2pdf().set({margin:[10,10,12,10],filename:`code-${stamp}.pdf`,image:{type:'jpeg',quality:.96},html2canvas:{scale:2,useCORS:true,backgroundColor:'#ffffff',logging:false},jsPDF:{unit:'mm',format:'a4',orientation:'portrait'},pagebreak:{mode:['avoid-all','css','legacy']}}).from(h).save();
-    toast('⬇️ PDF downloaded');
-  }catch(e){ toast('❌ PDF: '+e.message, 3600); }
+    toast('[ok] PDF downloaded');
+  }catch(e){ toast('[err] PDF: '+e.message, 3600); }
   finally{ h.remove(); }
 }
 // ZIP writer
@@ -1762,7 +1796,7 @@ function buildZip(files){
 }
 
 /* ============ OSINT HELPERS ============ */
-function showOut(el, html, isErr){ el.innerHTML=isErr?`<span class="err">❌ ${escapeHtml(html)}</span>`:html; el.classList.add('show'); }
+function showOut(el, html, isErr){ el.innerHTML=isErr?`<span class="err">${escapeHtml(html)}</span>`:html; el.classList.add('show'); }
 async function getJSON(url, opts){ const r=await fetch(url,opts); if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }
 
 /* MY IP */
@@ -1798,7 +1832,7 @@ $('#myIpBtn').addEventListener('click', async()=>{
 $('#ipBtn').addEventListener('click', async()=>{
   const q=$('#ipInput').value.trim();
   const out=$('#ipOut');
-  if(!q){ toast('⚠️ Enter an IP or domain'); return; }
+  if(!q){ toast('[warn] Enter an IP or domain'); return; }
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Checking…';
   const isIP=/^(\d{1,3}\.){3}\d{1,3}$/.test(q) || /^[a-f0-9:]{8,}$/i.test(q);
   try{
@@ -1847,13 +1881,13 @@ $('#dnsBtn').addEventListener('click', async()=>{
   const name=$('#dnsInput').value.trim();
   const type=$('#dnsType').value;
   const out=$('#dnsOut');
-  if(!name){ toast('⚠️ Enter a domain'); return; }
+  if(!name){ toast('[warn] Enter a domain'); return; }
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Querying…';
   try{
     const d=await getJSON(`https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(name)}&type=${type}`,{headers:{'Accept':'application/dns-json'}});
     if(!d.Answer&&!d.Authority){ showOut(out,'No records found (Status: '+(d.Status??'?')+')',true); return; }
     let s=`<span class="k">Domain:</span> ${escapeHtml(name)}\n<span class="k">Type:</span> ${escapeHtml(type)}\n`;
-    s+=`<span class="k">Status:</span> ${d.Status===0?'<span class="ok">NOERROR ✅</span>':'Code '+d.Status}\n`;
+    s+=`<span class="k">Status:</span> ${d.Status===0?'<span class="ok">NOERROR </span>':'Code '+d.Status}\n`;
     s+=`<span class="k">Records:</span> ${(d.Answer||[]).length}\n\n`;
     (d.Answer||[]).forEach((r,i)=>{
       s+=`${i+1}. <span class="k">${escapeHtml(r.name)}</span>\n   TTL: ${r.TTL}  |  Type: ${r.type}\n   → ${escapeHtml(r.data)}\n\n`;
@@ -1870,7 +1904,7 @@ $('#dnsBtn').addEventListener('click', async()=>{
 $('#whoisBtn').addEventListener('click', async()=>{
   const d=$('#whoisInput').value.trim().replace(/^https?:\/\//,'').split('/')[0];
   const out=$('#whoisOut');
-  if(!d){ toast('⚠️ Enter a domain'); return; }
+  if(!d){ toast('[warn] Enter a domain'); return; }
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> RDAP query…';
   try{
     const j=await getJSON('https://rdap.org/domain/'+encodeURIComponent(d));
@@ -1902,7 +1936,7 @@ $('#whoisBtn').addEventListener('click', async()=>{
 $('#sslBtn').addEventListener('click', async()=>{
   const d=$('#sslInput').value.trim().replace(/^https?:\/\//,'').split('/')[0];
   const out=$('#sslOut');
-  if(!d){ toast('⚠️ Enter a domain'); return; }
+  if(!d){ toast('[warn] Enter a domain'); return; }
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Querying crt.sh…';
   try{
     const arr=await getJSON('https://crt.sh/?q='+encodeURIComponent(d)+'&output=json');
@@ -1926,7 +1960,7 @@ $('#sslBtn').addEventListener('click', async()=>{
 $('#techBtn').addEventListener('click', async()=>{
   let d=$('#techInput').value.trim().replace(/^https?:\/\//,'').split('/')[0];
   const out=$('#techOut');
-  if(!d){ toast('⚠️ Enter a domain'); return; }
+  if(!d){ toast('[warn] Enter a domain'); return; }
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Detecting…';
   try{
     // use allorigins to fetch headers via response inspection
@@ -2053,7 +2087,7 @@ function renderUnameResults(){
   if(pending.length) html+=renderSection('Scanning…','pending',pending,u,false);
   if(unk.length) html+=renderSection('Manual Check','unk',unk,u,unk.length>24);
   if(miss.length) html+=renderSection('Not Found','miss',miss,u,miss.length>6);
-  if(!html) html='<div class="empty"><span class="ico">🤷</span>No results.</div>';
+  if(!html) html='<div class="empty"><span class="ico"></span>No results.</div>';
   c.innerHTML=html;
   c.querySelectorAll('.uname-section .toggle').forEach(btn=>{
     btn.addEventListener('click',()=>{
@@ -2081,7 +2115,7 @@ function updateScanStats(){
 }
 $('#unameBtn').addEventListener('click', async()=>{
   const u=$('#unameInput').value.trim().replace(/^@/,'');
-  if(!u){ toast('⚠️ Enter a username'); return; }
+  if(!u){ toast('[warn] Enter a username'); return; }
   if(unameScanAbort) unameScanAbort.abort();
   unameScanAbort=new AbortController();
   const btn=$('#unameBtn'); btn.disabled=true;
@@ -2094,7 +2128,7 @@ $('#unameBtn').addEventListener('click', async()=>{
   $('#unameBar').style.width='0%';
   renderUnameResults(); updateScanStats();
   const autoSites=PRIORITY_SITES.filter(s=>s.auto);
-  toast(`🚀 Scanning ${autoSites.length} platforms…`, 2500);
+  toast(`Scanning ${autoSites.length} platforms…`, 2500);
   let done=0;
   await Promise.all(autoSites.map(async site=>{
     if(unameScanAbort.signal.aborted) return;
@@ -2109,7 +2143,7 @@ $('#unameBtn').addEventListener('click', async()=>{
   $('#unameBar').style.width='100%';
   renderUnameResults(); updateScanStats();
   btn.disabled=false;
-  toast('✅ Scan complete', 3000);
+  toast('[ok] Scan complete', 3000);
   setTimeout(()=>{ $('#unameProgress').classList.remove('show'); }, 800);
 });
 $('#unameReset').addEventListener('click',()=>{
@@ -2122,22 +2156,22 @@ $('#unameReset').addEventListener('click',()=>{
   $('#unameSummary').style.display='none';
   $('#unameProgress').classList.remove('show');
   $('#unameAdvanced').innerHTML='';
-  toast('🗑️ Cleared');
+  toast('Cleared');
 });
 $('#unameCsv').addEventListener('click',()=>{
   const u=$('#unameInput').value.trim().replace(/^@/,'');
-  if(!u){ toast('⚠️ Run a scan first'); return; }
+  if(!u){ toast('[warn] Run a scan first'); return; }
   const rows=[['Platform','Category','Status','Profile URL']];
   PRIORITY_SITES.forEach(s=>{ rows.push([s.name,s.cat,unameResults[s.name]||'pending',getProfileUrl(s,u)]); });
   const csv=rows.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(',')).join('\n');
   const stamp=new Date().toISOString().slice(0,19).replace(/[:T]/g,'-');
   downloadBlob(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}), `glsorun-${u}-${stamp}.csv`);
-  toast('⬇️ CSV exported');
+  toast('[ok] CSV exported');
 });
 $('#unameAdvancedBtn').addEventListener('click', async()=>{
   const box=$('#unameAdvanced');
   const u=$('#unameInput').value.trim().replace(/^@/,'');
-  if(!u){ toast('⚠️ Enter a username first'); return; }
+  if(!u){ toast('[warn] Enter a username first'); return; }
   if(WMN_CACHE){ renderAdvanced(WMN_CACHE,u); return; }
   box.innerHTML='<div class="empty"><span class="spin"></span> Loading directory…</div>';
   try{
@@ -2146,7 +2180,7 @@ $('#unameAdvancedBtn').addEventListener('click', async()=>{
     const j=await r.json();
     WMN_CACHE=(j.sites||[]).filter(s=>s.uri_check);
     renderAdvanced(WMN_CACHE,u);
-  }catch(e){ box.innerHTML=`<div class="empty"><span class="ico">⚠️</span>Could not load: ${escapeHtml(e.message)}</div>`; }
+  }catch(e){ box.innerHTML=`<div class="empty"><span class="ico"></span>Could not load: ${escapeHtml(e.message)}</div>`; }
 });
 function renderAdvanced(sites, username){
   const box=$('#unameAdvanced');
@@ -2174,7 +2208,7 @@ function renderAdvanced(sites, username){
 $('#emailBtn').addEventListener('click',()=>{
   const email=$('#emailInput').value.trim();
   const out=$('#emailOut'), links=$('#emailLinks'); links.innerHTML='';
-  if(!email){ toast('⚠️ Enter an email'); return; }
+  if(!email){ toast('[warn] Enter an email'); return; }
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ showOut(out,'Invalid email format',true); return; }
   const [local,domain]=email.split('@');
   const hash=md5(email.trim().toLowerCase());
@@ -2203,7 +2237,7 @@ $('#emailBtn').addEventListener('click',()=>{
 $('#phoneBtn').addEventListener('click',()=>{
   const raw=$('#phoneInput').value.trim();
   const out=$('#phoneOut'), links=$('#phoneLinks'); links.innerHTML='';
-  if(!raw){ toast('⚠️ Enter a phone number'); return; }
+  if(!raw){ toast('[warn] Enter a phone number'); return; }
   if(typeof libphonenumber==='undefined'){ showOut(out,'libphonenumber-js failed to load. Check internet.',true); return; }
   let parsed=null, usedCountry=null;
   try{
@@ -2223,7 +2257,7 @@ $('#phoneBtn').addEventListener('click',()=>{
   const e164=parsed.number;
   let s='';
   s+=kv('Input',raw)+'\n';
-  s+=kv('Valid',valid?'Yes ✅':'No ⚠️')+'\n';
+  s+=kv('Valid',valid?'Yes ':'No ')+'\n';
   s+=kv('Country',parsed.country||'—')+'\n';
   s+=kv('Calling Code','+'+parsed.countryCallingCode)+'\n';
   s+=kv('National Number',parsed.nationalNumber)+'\n';
@@ -2252,7 +2286,7 @@ $('#phoneBtn').addEventListener('click',()=>{
 $('#socialBtn').addEventListener('click', async()=>{
   const u=$('#socialInput').value.trim().replace(/^@/,'');
   const out=$('#socialOut');
-  if(!u){ toast('⚠️ Enter a username'); return; }
+  if(!u){ toast('[warn] Enter a username'); return; }
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Analyzing…';
   const results=[];
   const checks=[
@@ -2275,13 +2309,13 @@ $('#socialBtn').addEventListener('click', async()=>{
   let s='';
   results.forEach(r=>{
     if(r.status==='found'){
-      s+=`<span class="ok">✅ ${r.name}</span>\n`;
+      s+=`<span class="ok">${r.name}</span>\n`;
       Object.entries(r.data).forEach(([k,v])=>{ s+=`   ${k}: ${escapeHtml(String(v))}\n`; });
       s+='\n';
     } else if(r.status==='not found'){
-      s+=`<span class="k">⚪ ${r.name}: not found</span>\n\n`;
+      s+=`<span class="k">${r.name}: not found</span>\n\n`;
     } else {
-      s+=`<span class="err">⚠️ ${r.name}: error</span>\n\n`;
+      s+=`<span class="err">${r.name}: error</span>\n\n`;
     }
   });
   out.innerHTML=`<pre style="margin:0;white-space:pre-wrap;font:inherit">${s||'No public data found.'}</pre>`;
@@ -2290,14 +2324,14 @@ $('#socialBtn').addEventListener('click', async()=>{
 /* WAYBACK */
 $('#wbBtn').addEventListener('click', async()=>{
   let url=$('#wbInput').value.trim(), out=$('#wbOut');
-  if(!url){ toast('⚠️ Enter a URL'); return; }
+  if(!url){ toast('[warn] Enter a URL'); return; }
   if(!/^https?:\/\//i.test(url)) url='http://'+url;
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Searching archive…';
   try{
     const d=await getJSON('https://archive.org/wayback/available?url='+encodeURIComponent(url));
     if(!d.archived_snapshots||!d.archived_snapshots.closest){ showOut(out,'No snapshot found.',true); return; }
     const s=d.archived_snapshots.closest;
-    let r='<span class="ok">✅ Snapshot found!</span>\n\n';
+    let r='<span class="ok">Snapshot found!</span>\n\n';
     r+=kv('Archive URL',s.url)+'\n';
     r+=kv('Timestamp',s.timestamp)+'\n';
     r+=kv('Status',s.status)+'\n';
@@ -2309,7 +2343,7 @@ $('#wbBtn').addEventListener('click', async()=>{
 /* REVERSE IMAGE */
 $('#imgUrlBtn').addEventListener('click',()=>{
   let u=$('#imgUrlInput').value.trim();
-  if(!u){ toast('⚠️ Enter an image URL'); return; }
+  if(!u){ toast('[warn] Enter an image URL'); return; }
   if(!/^https?:\/\//i.test(u)) u='https://'+u;
   const e=encodeURIComponent(u);
   const list=[
@@ -2323,7 +2357,7 @@ $('#imgUrlBtn').addEventListener('click',()=>{
   ];
   const box=$('#imgLinks'); box.innerHTML='';
   list.forEach(([n,url])=>{ const a=document.createElement('a'); a.className='link'; a.href=url; a.target='_blank'; a.rel='noopener'; a.textContent=n; box.appendChild(a); });
-  toast('🔍 Links ready');
+  toast('Links ready');
 });
 
 /* SPEED TEST */
@@ -2372,16 +2406,16 @@ $('#speedBtn').addEventListener('click', async()=>{
     const ulMbps=(payload.length*8)/((performance.now()-uStart)/1000)/1e6;
     $('#ulNum').textContent=ulMbps.toFixed(1);
     setPct(100);
-    stage.textContent='Done ✅';
+    stage.textContent='Done ';
     showOut($('#speedOut'),
       `<span class="k">Download:</span> ${dlMbps.toFixed(2)} Mbps\n`+
       `<span class="k">Upload:</span> ${ulMbps.toFixed(2)} Mbps\n`+
       `<span class="k">Ping:</span> ${pingMs.toFixed(0)} ms\n`, false);
-    toast('⚡ Speed test finished');
+    toast('Speed test finished');
   }catch(e){
     stage.textContent='Failed';
     showOut($('#speedOut'),'Speed test failed: '+e.message,true);
-    toast('❌ Speed test error', 3200);
+    toast('[err] Speed test error', 3200);
   }finally{
     btn.disabled=false;
     setTimeout(()=>{ prog.classList.remove('show'); meta.style.display='none'; }, 1500);
@@ -2423,7 +2457,7 @@ async function analyzeDeepfake(file){
     }
     let verdict='Likely real photo (no obvious AI signals)';
     let color='var(--ok)';
-    if(signals.length>=2){ verdict='⚠️ Possibly AI-generated'; color='var(--danger)'; }
+    if(signals.length>=2){ verdict='Possibly AI-generated'; color='var(--danger)'; }
     else if(signals.length===1){ verdict='Mixed signals — could be AI or edited'; color='var(--warn)'; }
     let s=`<span class="k">File:</span> ${escapeHtml(file.name)}\n`;
     s+=`<span class="k">Size:</span> ${humanSize(file.size)}\n`;
@@ -2439,7 +2473,7 @@ async function analyzeDeepfake(file){
 /* OSINT SEARCH FILTER */
 const osintSearch=$('#osintSearch');
 const allTools=$$('#osintTools .tool');
-$('#toolCountNum').textContent=allTools.length;
+{const _tc=$('#toolCountNum');if(_tc)_tc.textContent=allTools.length;}
 osintSearch.addEventListener('input',()=>{
   const q=osintSearch.value.toLowerCase().trim();
   allTools.forEach(t=>{
@@ -2452,7 +2486,7 @@ osintSearch.addEventListener('input',()=>{
 /* HASH */
 $('#hashBtn').addEventListener('click', async()=>{
   const text=$('#hashInput').value, out=$('#hashOut');
-  if(!text){ toast('⚠️ Enter some text'); return; }
+  if(!text){ toast('[warn] Enter some text'); return; }
   out.classList.add('show'); out.innerHTML='<span class="spin"></span> Generating…';
   const enc=new TextEncoder().encode(text);
   let s=kv('Input Length',text.length+' chars, '+enc.length+' bytes')+'\n\n';
@@ -2469,7 +2503,7 @@ $('#hashBtn').addEventListener('click', async()=>{
 /* ENCODE */
 $('#encBtn').addEventListener('click',()=>{
   const text=$('#encInput').value, mode=$('#encMode').value, out=$('#encOut');
-  if(!text){ toast('⚠️ Enter some text'); return; }
+  if(!text){ toast('[warn] Enter some text'); return; }
   out.classList.add('show');
   let result='';
   try{
@@ -2504,7 +2538,7 @@ $('#pwGen').addEventListener('click',()=>{
   if(nums) chars+='0123456789';
   if(syms) chars+='!@#$%^&*()_+-=[]{}|;:,.<>?';
   if(noSim) chars=chars.replace(/[il1Io0O]/g,'');
-  if(!chars){ toast('⚠️ Select at least one character type'); return; }
+  if(!chars){ toast('[warn] Select at least one character type'); return; }
   const arr=new Uint32Array(len);
   crypto.getRandomValues(arr);
   pwValue='';
@@ -2532,52 +2566,52 @@ $('#pwGen').addEventListener('click',()=>{
   $('#pwStrength').style.color=color;
 });
 $('#pwCopy').addEventListener('click',()=>{
-  if(!pwValue){ toast('⚠️ Generate first'); return; }
-  navigator.clipboard.writeText(pwValue).then(()=>toast('📋 Copied!')).catch(()=>toast('❌ Copy failed'));
+  if(!pwValue){ toast('[warn] Generate first'); return; }
+  navigator.clipboard.writeText(pwValue).then(()=>toast('[ok] Copied!')).catch(()=>toast('[err] Copy failed'));
 });
 $('#pwDisplay').addEventListener('click',()=>{
   if(!pwValue) return;
-  navigator.clipboard.writeText(pwValue).then(()=>toast('📋 Copied!')).catch(()=>{});
+  navigator.clipboard.writeText(pwValue).then(()=>toast('[ok] Copied!')).catch(()=>{});
 });
 
 /* QR CODE */
 $('#qrGen').addEventListener('click', async()=>{
   const text=$('#qrInput').value.trim();
-  if(!text){ toast('⚠️ Enter text or URL'); return; }
-  if(typeof QRCode==='undefined'){ toast('❌ QR library not loaded. Check internet.'); return; }
+  if(!text){ toast('[warn] Enter text or URL'); return; }
+  if(typeof QRCode==='undefined'){ toast('[err] QR library not loaded. Check internet.'); return; }
   const size=parseInt($('#qrSize').value);
   const canvas=$('#qrCanvas');
   try{
     await QRCode.toCanvas(canvas, text, {width:size, margin:2, color:{dark:'#3a4657', light:'#ffffff'}});
     $('#qrWrap').style.display='block';
-    toast('📱 QR generated');
-  }catch(e){ toast('❌ '+e.message); }
+    toast('[ok] QR generated');
+  }catch(e){ toast('[err] '+e.message); }
 });
 $('#qrDl').addEventListener('click',()=>{
   const canvas=$('#qrCanvas');
-  canvas.toBlob(b=>{ downloadBlob(b, 'qr-'+Date.now()+'.png'); toast('⬇️ QR downloaded'); }, 'image/png');
+  canvas.toBlob(b=>{ downloadBlob(b, 'qr-'+Date.now()+'.png'); toast('[ok] QR downloaded'); }, 'image/png');
 });
 
 /* JSON */
 $('#jsonFormat').addEventListener('click',()=>{
   const t=$('#jsonInput').value, out=$('#jsonOut');
-  if(!t.trim()){ toast('⚠️ Enter JSON'); return; }
+  if(!t.trim()){ toast('[warn] Enter JSON'); return; }
   out.classList.add('show');
   try{
     const o=JSON.parse(t);
     out.innerHTML=`<pre style="margin:0;white-space:pre-wrap;font:inherit">${escapeHtml(JSON.stringify(o,null,2))}</pre>`;
-    toast('✅ Valid JSON');
-  }catch(e){ out.innerHTML=`<span class="err">❌ Invalid: ${escapeHtml(e.message)}</span>`; }
+    toast('[ok] Valid JSON');
+  }catch(e){ out.innerHTML=`<span class="err">Invalid: ${escapeHtml(e.message)}</span>`; }
 });
 $('#jsonMinify').addEventListener('click',()=>{
   const t=$('#jsonInput').value, out=$('#jsonOut');
-  if(!t.trim()){ toast('⚠️ Enter JSON'); return; }
+  if(!t.trim()){ toast('[warn] Enter JSON'); return; }
   out.classList.add('show');
   try{
     const o=JSON.parse(t);
     out.innerHTML=`<pre style="margin:0;white-space:pre-wrap;font:inherit">${escapeHtml(JSON.stringify(o))}</pre>`;
-    toast('✅ Minified');
-  }catch(e){ out.innerHTML=`<span class="err">❌ Invalid: ${escapeHtml(e.message)}</span>`; }
+    toast('[ok] Minified');
+  }catch(e){ out.innerHTML=`<span class="err">Invalid: ${escapeHtml(e.message)}</span>`; }
 });
 $('#jsonClear').addEventListener('click',()=>{ $('#jsonInput').value=''; $('#jsonOut').classList.remove('show'); });
 
@@ -2606,7 +2640,7 @@ function updateColor(){
 $('#colorInput').addEventListener('input', updateColor);
 updateColor();
 $('#colorCopy').addEventListener('click',()=>{
-  navigator.clipboard.writeText($('#colorInput').value).then(()=>toast('📋 HEX copied')).catch(()=>{});
+  navigator.clipboard.writeText($('#colorInput').value).then(()=>toast('[ok] HEX copied')).catch(()=>{});
 });
 
 /* MD5 */
@@ -2668,14 +2702,8 @@ Plain text, short lists, occasional **bold**.`;
     encoder:['utils','#encInput','Encoder / Decoder'], qr:['utils','#qrInput','QR Generator'],
     password:['utils','#pwGen','Password Generator'], json:['utils','#jsonInput','JSON Formatter'], color:['utils','#colorInput','Color Picker']
   };
-  const CHIPS=[
-    'How do I look up a domain?',
-    'How do I strip photo metadata and check if an image is real?',
-    'How do I spot a scam or phishing link?',
-    'How do I check my own digital footprint?',
-    'Where can I find a username, and how?'
-  ];
-  const GREETING="Hi! I'm Argus, your toolkit assistant. Ask me anything about OSINT, image metadata, spotting scams, or code — I'll point you to the right tool and can open it directly.";
+  const CHIPS=['How do I look up a domain?','Analyze an image for metadata','Help me write or debug code'];
+  const GREETING="How can I help?";
 
   /* Page version */
   const pageLog=$('#argusPageLog'), pageIn=$('#argusPageIn');
@@ -2727,7 +2755,7 @@ Plain text, short lists, occasional **bold**.`;
   }
   function openTool(key){
     const t=TOOLS[key]; if(!t) return;
-    showPage(t[0]);
+    gotoToolEl(t[0],$(t[1]));
     setTimeout(()=>{
       const el=$(t[1]); if(!el) return;
       const card=el.closest('.tool, .card') || el;
@@ -2779,13 +2807,13 @@ Plain text, short lists, occasional **bold**.`;
   });
   let attachments=[];
   function addAttachment(file){
-    if(file.size>5*1024*1024){ toast('⚠️ File too large (max 5MB)'); return; }
-    if(attachments.length>=3){ toast('⚠️ Max 3 attachments'); return; }
+    if(file.size>5*1024*1024){ toast('[warn] File too large (max 5MB)'); return; }
+    if(attachments.length>=3){ toast('[warn] Max 3 attachments'); return; }
     const entry={file, previewUrl:null, textContent:null};
     const chip=document.createElement('div');
     chip.className='chip-file';
     const size=humanSize(file.size);
-    chip.innerHTML='<span>📎 '+escapeHtml(file.name)+' ('+size+')</span><span class="x">✕</span>';
+    chip.innerHTML='<span>'+escapeHtml(file.name)+' ('+size+')</span><span class="x">✕</span>';
     if(file.type.startsWith('image/')){
       entry.previewUrl=URL.createObjectURL(file);
       chip.insertAdjacentHTML('afterbegin','<img src="'+entry.previewUrl+'" alt="">');
@@ -2862,7 +2890,7 @@ Plain text, short lists, occasional **bold**.`;
     }catch(e){
       history.pop();
       bubble.classList.add('argus-err');
-      bubble.textContent='⚠️ Could not get a response right now. Check your internet and try again. If a Puter login popup appeared, please complete it.';
+      bubble.textContent='Could not get a response right now. Check your internet and try again. If a Puter login popup appeared, please complete it.';
     }
     busy=false; $('#argusPageSend').disabled=false; scroll();
   }
@@ -2889,14 +2917,14 @@ Plain text, short lists, occasional **bold**.`;
     if(out.querySelector('.argus-explain, .spin, .err')) return;
     if(!out.classList.contains('show') || out.textContent.trim().length<20) return;
     const b=document.createElement('button');
-    b.type='button'; b.className='argus-explain'; b.textContent='🤖 Explain with Argus';
+    b.type='button'; b.className='argus-explain'; b.textContent='Explain with Argus';
     b.addEventListener('click',()=>{
       const clone=out.cloneNode(true);
       clone.querySelectorAll('.argus-explain').forEach(x=>x.remove());
       clone.querySelectorAll('br').forEach(x=>x.replaceWith('\n'));
       const txt=(clone.textContent||'').replace(/\n{3,}/g,'\n\n').trim().slice(0,3500);
       showPage('argus');
-      send('Explain this result in plain language: what does it mean, and is anything worth attention or suspicious?\n\n'+txt, '🤖 Explain this result');
+      send('Explain this result in plain language: what does it mean, and is anything worth attention or suspicious?\n\n'+txt, 'Explain this result');
     });
     out.appendChild(b);
   }
@@ -2904,9 +2932,200 @@ Plain text, short lists, occasional **bold**.`;
 
 /* INIT */
 (function(){
-  preview.srcdoc='<body style="font-family:system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0;background:transparent;color:#8a95a6;font-size:14px;text-align:center;line-height:1.8"><div><div style="font-size:38px;margin-bottom:10px;opacity:.5">👁️</div>Live preview will appear here<br><span style="font-size:12px;opacity:.7">Write code on the left or click "Load Sample"</span></div></body>';
-  console.log('%cglsorun Toolkit ready ✨','color:#5b7cfa;font-weight:700;font-size:14px');
+  preview.srcdoc='<body style="font-family:system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0;background:transparent;color:#8a95a6;font-size:14px;text-align:center;line-height:1.8"><div><div style="font-size:38px;margin-bottom:10px;opacity:.5"></div>Live preview will appear here<br><span style="font-size:12px;opacity:.7">Write code on the left or click "Load Sample"</span></div></body>';
+  console.log('%cglsorun Toolkit ready ','color:#5b7cfa;font-weight:700;font-size:14px');
 })();
+</script>
+<script>
+(function(g){
+const EXP=new Uint8Array(512),LOG=new Uint8Array(256);
+for(let i=0,x=1;i<255;i++){EXP[i]=x;LOG[x]=i;x<<=1;if(x&256)x^=285}
+for(let i=255;i<512;i++)EXP[i]=EXP[i-255];
+const mul=(a,b)=>a&&b?EXP[LOG[a]+LOG[b]]:0;
+function rs(d,n){let gp=[1];for(let i=0;i<n;i++){const t=new Array(gp.length+1).fill(0);for(let j=0;j<gp.length;j++){t[j]^=gp[j];t[j+1]^=mul(gp[j],EXP[i])}gp=t}
+ const r=new Array(n).fill(0);for(const x of d){const f=x^r[0];r.shift();r.push(0);for(let i=0;i<n;i++)r[i]^=mul(gp[i+1],f)}return r}
+const T=[null,[10,[1,16]],[16,[1,28]],[26,[1,44]],[18,[2,32]],[24,[2,43]],[16,[4,27]],[18,[4,31]],[22,[2,38,2,39]],[22,[3,36,2,37]],[26,[4,43,1,44]]];
+const AL=[0,[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50]];
+function bytes(s){return Array.from(new TextEncoder().encode(s))}
+function make(text){
+ const b=bytes(text);let v=0,blocks;
+ for(let k=1;k<=10;k++){const bl=T[k][1];const cap=bl[0]*bl[1]+(bl[2]?bl[2]*bl[3]:0);if(cap*8>=4+(k<10?8:16)+b.length*8){v=k;break}}
+ if(!v)throw new Error('Text too long (max about 210 characters)');
+ const [ecl,bl]=T[v];const total=bl[0]*bl[1]+(bl[2]?bl[2]*bl[3]:0);
+ let bits=[];const put=(val,n)=>{for(let i=n-1;i>=0;i--)bits.push((val>>>i)&1)};
+ put(4,4);put(b.length,v<10?8:16);b.forEach(x=>put(x,8));
+ put(0,Math.min(4,total*8-bits.length));while(bits.length%8)bits.push(0);
+ const dc=[];for(let i=0;i<bits.length;i+=8){let x=0;for(let j=0;j<8;j++)x=x*2+bits[i+j];dc.push(x)}
+ for(let p=0xEC;dc.length<total;p^=0xEC^0x11)dc.push(p);
+ const bs=[];let o=0;for(let i=0;i<bl.length;i+=2)for(let j=0;j<bl[i];j++){bs.push(dc.slice(o,o+bl[i+1]));o+=bl[i+1]}
+ const es=bs.map(x=>rs(x,ecl));const all=[];const mx=Math.max(...bs.map(x=>x.length));
+ for(let i=0;i<mx;i++)bs.forEach(x=>{if(i<x.length)all.push(x[i])});
+ for(let i=0;i<ecl;i++)es.forEach(x=>all.push(x[i]));
+ const n=17+4*v,m=[],f=[];for(let i=0;i<n;i++){m.push(new Array(n).fill(false));f.push(new Array(n).fill(false))}
+ const sf=(x,y,c)=>{if(x>=0&&y>=0&&x<n&&y<n){m[y][x]=c;f[y][x]=true}};
+ for(let i=0;i<n;i++){sf(6,i,i%2==0);sf(i,6,i%2==0)}
+ for(const [cx,cy] of [[3,3],[n-4,3],[3,n-4]])for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){const d=Math.max(Math.abs(dx),Math.abs(dy));sf(cx+dx,cy+dy,d!=2&&d!=4)}
+ const ap=AL[v];for(let a=0;a<ap.length;a++)for(let c=0;c<ap.length;c++){if((a==0&&c==0)||(a==0&&c==ap.length-1)||(a==ap.length-1&&c==0))continue;
+  for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)sf(ap[a]+dx,ap[c]+dy,Math.max(Math.abs(dx),Math.abs(dy))!=1)}
+ const fmt=mk=>{let r=mk;for(let i=0;i<10;i++)r=(r<<1)^((r>>>9)*0x537);const bt=((mk<<10)|r)^0x5412,g=i=>((bt>>>i)&1)==1;
+  for(let i=0;i<=5;i++)sf(8,i,g(i));sf(8,7,g(6));sf(8,8,g(7));sf(7,8,g(8));for(let i=9;i<15;i++)sf(14-i,8,g(i));
+  for(let i=0;i<8;i++)sf(n-1-i,8,g(i));for(let i=8;i<15;i++)sf(8,n-15+i,g(i));sf(8,n-8,true)};
+ fmt(0);
+ if(v>=7){let r=v;for(let i=0;i<12;i++)r=(r<<1)^((r>>>11)*0x1F25);const bt=(v<<12)|r;for(let i=0;i<18;i++){const c=((bt>>>i)&1)==1,a=n-11+i%3,q=Math.floor(i/3);sf(a,q,c);sf(q,a,c)}}
+ let k=0;for(let right=n-1;right>=1;right-=2){if(right==6)right=5;for(let vert=0;vert<n;vert++)for(let j=0;j<2;j++){const x=right-j,up=((right+1)&2)==0,y=up?n-1-vert:vert;
+  if(!f[y][x]&&k<all.length*8){m[y][x]=((all[k>>>3]>>>(7-(k&7)))&1)==1;k++}}}
+ const MK=[(x,y)=>(x+y)%2==0,(x,y)=>y%2==0,(x,y)=>x%3==0,(x,y)=>(x+y)%3==0,(x,y)=>(Math.floor(x/3)+Math.floor(y/2))%2==0,(x,y)=>x*y%2+x*y%3==0,(x,y)=>(x*y%2+x*y%3)%2==0,(x,y)=>((x+y)%2+x*y%3)%2==0];
+ const ap2=mk=>{for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(!f[y][x]&&MK[mk](x,y))m[y][x]=!m[y][x]};
+ const pen=()=>{let p=0;const line=a=>{let run=1;for(let i=1;i<=a.length;i++){if(i<a.length&&a[i]==a[i-1])run++;else{if(run>=5)p+=run-2;run=1}}
+   const s=a.map(c=>c?1:0).join('');for(const pt of['10111010000','00001011101']){let q=-1;while((q=s.indexOf(pt,q+1))>=0)p+=40}};
+  for(let y=0;y<n;y++)line(m[y]);for(let x=0;x<n;x++)line(m.map(r=>r[x]));
+  for(let y=0;y<n-1;y++)for(let x=0;x<n-1;x++)if(m[y][x]==m[y][x+1]&&m[y][x]==m[y+1][x]&&m[y][x]==m[y+1][x+1])p+=3;
+  let d=0;m.forEach(r=>r.forEach(c=>{if(c)d++}));p+=Math.floor(Math.abs(d*20-n*n*10)/(n*n))*10;return p};
+ let best=0,bp=1e9;for(let mk=0;mk<8;mk++){ap2(mk);fmt(mk);const p=pen();if(p<bp){bp=p;best=mk}ap2(mk)}
+ ap2(best);fmt(best);return m}
+g.QRCode={make,toCanvas:(cv,text,o)=>new Promise((res,rej)=>{try{o=o||{};const m=make(text),mg=o.margin==null?2:o.margin,n=m.length,sc=Math.max(1,Math.floor((o.width||256)/(n+2*mg))),w=(n+2*mg)*sc;
+ cv.width=cv.height=w;const c=cv.getContext('2d');c.fillStyle=(o.color&&o.color.light)||'#fff';c.fillRect(0,0,w,w);c.fillStyle=(o.color&&o.color.dark)||'#000';
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(m[y][x])c.fillRect((x+mg)*sc,(y+mg)*sc,sc,sc);res(cv)}catch(e){rej(e)}})};
+})(typeof window!=='undefined'?window:globalThis);
+
+</script>
+<script>
+(function(){
+const $=(s,r)=>(r||document).querySelector(s),$$=(s,r)=>[...(r||document).querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sv=d=>'<svg class="gi" viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
+const IC={image:'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M4 17l5-5 4 4 3-3 4 4"/>',osint:'<path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3"/><circle cx="11.5" cy="11.5" r="3"/><path d="M14 14l2.5 2.5"/>',code:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/>',utils:'<path d="M14 7a4 4 0 015-4l-3 3 2 2 3-3a4 4 0 01-5 6l-8 9-3-3 9-8z"/>',arrow:'<path d="M7 17L17 7M9 7h8v8"/>',chev:'<path d="M9 6l6 6-6 6"/>',
+ dl:'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>',fmt:'<path d="M4 6h16M4 10h10M4 14h16M4 18h10"/>',min:'<path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/>',val:'<path d="M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM9 12l2 2 4-4"/>',seo:'<circle cx="11" cy="11" r="7"/><path d="M8 11l2 2 4-4M20 20l-4-4"/>',media:'<rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 9l4-2v10l-4-2"/>',txt:'<path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/>',ent:'<path d="M9 7H6v10h3M15 7h3v10h-3"/>',acc:'<circle cx="12" cy="5" r="1.8"/><path d="M5 9h14M12 9v6M9 21l3-6 3 6"/>',hash:'<path d="M5 9h14M5 15h14M10 4L8 20M16 4l-2 16"/>',key:'<circle cx="8" cy="12" r="3.5"/><path d="M11.5 12H21M18 12v3"/>',qr:'<rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><path d="M14 14h3v3h3M14 20h6"/>',json:'<path d="M9 4C6 4 7 9 4 12c3 3 2 8 5 8M15 4c3 0 2 5 5 8-3 3-2 8-5 8"/>',color:'<path d="M12 3c5 5 7 8 7 11a7 7 0 01-14 0c0-3 2-6 7-11z"/>'};
+const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const CATS={image:['Image Tools','Image utilities'],osint:['OSINT Tools','Research tools'],code:['Developer','Development tools'],utils:['Utilities','Everyday tools']};
+const tools=[],cur={};
+/* ---------- DEVELOPER TOOLS ---------- */
+const VOID=/^(area|base|br|col|embed|hr|img|input|link|meta|source|track|wbr)$/i;
+const P=h=>new DOMParser().parseFromString(h,'text/html');
+const R=(s,t)=>({s,t});
+const D={
+fmt(h){const t=h.replace(/>\s+</g,'><').split(/(<[^>]+>)/).filter(x=>x.trim());let d=0;const o=[];
+ for(const x of t){const g=x.match(/^<\/?([a-zA-Z0-9-]+)/);if(/^<!/.test(x)||!g){o.push('  '.repeat(d)+x.trim());continue}
+  const close=x[1]==='/',self=/\/>$/.test(x)||VOID.test(g[1]);if(close)d=Math.max(0,d-1);o.push('  '.repeat(d)+x.trim());if(!close&&!self)d++}
+ return {text:o.join('\n')}},
+min(h){const k=[];let s=h.replace(/<(pre|textarea|script|style)[\s\S]*?<\/\1>/gi,m=>{k.push(m);return '\u0000'+(k.length-1)+'\u0000'});
+ s=s.replace(/<!--(?!\[if)[\s\S]*?-->/g,'').replace(/\s+/g,' ').replace(/>\s+</g,'><').trim().replace(/\u0000(\d+)\u0000/g,(m,i)=>k[i]);
+ const a=new Blob([h]).size,b=new Blob([s]).size;return {rows:[R('ok','Before: '+a+' bytes'),R('ok','After: '+b+' bytes ('+(a?Math.round((a-b)/a*100):0)+'% smaller)')],text:s}},
+val(h){const r=[],c=h.replace(/<!--[\s\S]*?-->/g,'').replace(/<(script|style)[\s\S]*?<\/\1>/gi,'');
+ if(!/<!doctype html/i.test(h))r.push(R('warn','Missing <!DOCTYPE html>'));
+ if(!/<html[^>]*\blang=/i.test(c))r.push(R('warn','The <html> tag has no lang attribute'));
+ if(!/<title[\s>]/i.test(c))r.push(R('warn','Missing <title>'));
+ const st=[],re=/<(\/?)([a-zA-Z][a-zA-Z0-9-]*)([^>]*?)(\/?)>/g;let m;
+ while((m=re.exec(c))){const n=m[2].toLowerCase();if(VOID.test(n)||m[4])continue;
+  if(!m[1])st.push(n);else{const i=st.lastIndexOf(n);if(i<0)r.push(R('fail','Closing </'+n+'> has no opening tag'));else{while(st.length-1>i)r.push(R('fail','<'+st.pop()+'> is not closed before </'+n+'>'));st.pop()}}}
+ st.forEach(n=>r.push(R('fail','<'+n+'> is never closed')));
+ const ids={};(c.match(/\sid="([^"]*)"/g)||[]).forEach(x=>{const i=x.slice(5,-1);ids[i]=(ids[i]||0)+1});Object.keys(ids).filter(i=>ids[i]>1).forEach(i=>r.push(R('fail','Duplicate id "'+i+'" ('+ids[i]+' times)')));
+ const na=(c.match(/<img\b(?![^>]*\balt=)[^>]*>/gi)||[]).length;if(na)r.push(R('warn',na+' image(s) without alt text'));
+ if(!r.length)r.push(R('ok','No common problems found'));r.push(R('info','This is a basic check, not a full W3C validator.'));return {rows:r}},
+seo(h){const d=P(h),r=[],g=s=>d.querySelector(s),mt=n=>{const e=g('meta[name="'+n+'"]');return e?(e.content||'').trim():''};
+ const t=(g('title')||{}).textContent||'';r.push(!t?R('fail','No title'):t.length<30||t.length>60?R('warn','Title is '+t.length+' characters (aim for 30 to 60)'):R('ok','Title length is good ('+t.length+')'));
+ const ds=mt('description');r.push(!ds?R('fail','No meta description'):ds.length<70||ds.length>160?R('warn','Description is '+ds.length+' characters (aim for 70 to 160)'):R('ok','Description length is good ('+ds.length+')'));
+ const h1=d.querySelectorAll('h1').length;r.push(h1===1?R('ok','One h1 heading'):R(h1?'warn':'fail',h1+' h1 headings (use exactly one)'));
+ r.push(g('link[rel="canonical"]')?R('ok','Canonical link found'):R('warn','No canonical link'));
+ r.push(g('meta[name="viewport"]')?R('ok','Viewport meta found'):R('fail','No viewport meta (mobile)'));
+ r.push(d.documentElement.getAttribute('lang')?R('ok','Language is set'):R('warn','No lang attribute'));
+ ['og:title','og:description','og:image'].forEach(p=>r.push(g('meta[property="'+p+'"]')?R('ok',p+' found'):R('warn','Missing '+p)));
+ if(/noindex/i.test(mt('robots')))r.push(R('warn','Robots meta says noindex'));
+ const im=[...d.images].filter(i=>!i.hasAttribute('alt')).length;r.push(im?R('warn',im+' image(s) without alt'):R('ok','All images have alt'));return {rows:r}},
+media(h){const d=P(h),L=(t,a)=>[...d.querySelectorAll(a)].map(e=>e.getAttribute(t)).filter(Boolean),r=[],tx=[];
+ [['Images',L('src','img')],['Links',L('href','a[href]')],['Scripts',L('src','script[src]')],['Stylesheets',L('href','link[rel~=stylesheet]')],['Video and audio',L('src','video[src],audio[src],source[src]')],['Frames',L('src','iframe[src]')]].forEach(([n,a])=>{
+  r.push(R('info',n+': '+a.length));a.forEach(u=>{r.push(R('ok',u));tx.push(u)})});return {rows:r,text:tx.join('\n')}},
+txt(h){const d=P(h);d.querySelectorAll('script,style,noscript').forEach(e=>e.remove());let o='';
+ const B=/^(P|DIV|LI|H[1-6]|TR|SECTION|ARTICLE|HEADER|FOOTER|UL|OL|TABLE|PRE|BLOCKQUOTE)$/;
+ (function w(n){if(n.nodeType===3){o+=n.nodeValue.replace(/\s+/g,' ');return}if(n.nodeType!==1)return;if(n.tagName==='BR'){o+='\n';return}
+  const b=B.test(n.tagName);if(b)o+='\n';if(n.tagName==='LI')o+='- ';n.childNodes.forEach(w);if(b)o+='\n'})(d.body);
+ return {text:o.replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim()}},
+acc(h){const d=P(h),r=[],n=(x,f)=>f&&r.push(x);
+ r.push(d.documentElement.getAttribute('lang')?R('ok','Language is set'):R('fail','No lang attribute on <html>'));
+ r.push((d.querySelector('title')||{}).textContent?R('ok','Page has a title'):R('fail','Page has no title'));
+ const im=[...d.images].filter(i=>!i.hasAttribute('alt')).length;r.push(im?R('fail',im+' image(s) without alt'):R('ok','All images have alt'));
+ const fc=[...d.querySelectorAll('input:not([type=hidden]):not([type=submit]):not([type=button]),select,textarea')].filter(e=>!(e.getAttribute('aria-label')||e.getAttribute('aria-labelledby')||e.title||e.closest('label')||(e.id&&d.querySelector('label[for="'+e.id+'"]'))));
+ r.push(fc.length?R('fail',fc.length+' form control(s) without a label'):R('ok','Form controls have labels'));
+ const nb=[...d.querySelectorAll('button,a[href]')].filter(e=>!(e.textContent.trim()||e.getAttribute('aria-label')||e.title||e.querySelector('img[alt]:not([alt=""])')));
+ r.push(nb.length?R('fail',nb.length+' button/link(s) without a name'):R('ok','Buttons and links have names'));
+ const hs=[...d.querySelectorAll('h1,h2,h3,h4,h5,h6')].map(e=>+e.tagName[1]);let sk=0;hs.forEach((x,i)=>{if(i&&x>hs[i-1]+1)sk++});
+ r.push(sk?R('warn',sk+' heading level skip(s)'):R('ok','Heading order looks fine'));
+ const h1=hs.filter(x=>x===1).length;r.push(h1===1?R('ok','One h1 heading'):R('warn',h1+' h1 headings'));
+ const tb=d.querySelectorAll('[tabindex]:not([tabindex="0"]):not([tabindex^="-"])').length;if(tb)r.push(R('warn',tb+' element(s) with positive tabindex'));
+ const fr=[...d.querySelectorAll('iframe')].filter(e=>!e.title).length;if(fr)r.push(R('warn',fr+' iframe(s) without title'));
+ r.push(R('info','Automatic checks cover only part of accessibility. Test with a screen reader too.'));return {rows:r}}
+};
+const DEV=[['html-downloader','HTML Downloader','Save HTML files','dl','Download file',null,{file:1}],
+['formatter','Formatter','Clean your code','fmt','Format',D.fmt],['minifier','Minifier','Reduce file size','min','Minify',D.min],
+['validator','Validator','Find code errors','val','Validate',D.val],['seo-checker','SEO Checker','Inspect HTML SEO','seo','Check SEO',D.seo],
+['media-extractor','Media Extractor','Find images and links','media','Extract',D.media],['html-to-text','HTML to Text','Extract plain text','txt','Convert',D.txt],
+['entity-converter','Entity Converter','Encode and decode','ent','Convert',null,{ent:1}],['accessibility','Accessibility','Check HTML structure','acc','Check',D.acc]];
+const notify=(m)=>window.toast&&window.toast(m);
+function render(out,r){let h='';(r.rows||[]).forEach(x=>h+='<div class="dr s-'+x.s+'"><i></i><span>'+esc(x.t)+'</span></div>');
+ if(r.text!=null){h+='<pre class="dtx">'+esc(r.text)+'</pre><div class="row"><button class="btn dvcp" type="button">Copy</button></div>'}
+ out.innerHTML=h;const c=$('.dvcp',out);if(c)c.onclick=async()=>{try{await navigator.clipboard.writeText(r.text);notify('[ok] Copied')}catch(e){notify('[err] Copy failed')}}}
+function mkDev(a){let [sl,name,desc,ic,btn,fn,o]=a;o=o||{};const b=document.createElement('div');b.className='tbox dvbox';b.dataset.slug=sl;
+ b.innerHTML='<div class="dvh"><h2>'+name+'</h2><p>'+desc+'. Runs in your browser.</p></div><textarea class="dvin" spellcheck="false" aria-label="HTML input" placeholder="Paste HTML here"></textarea>'+
+ (o.file?'<input class="dvfn" type="text" aria-label="File name" placeholder="File name (page.html)">':'')+
+ (o.ent?'<div class="seg2" role="group"><label><input type="radio" name="e'+sl+'" value="enc" checked> Encode</label><label><input type="radio" name="e'+sl+'" value="dec"> Decode</label><label><input type="checkbox" class="dvna"> Numeric for non-ASCII</label></div>':'')+
+ '<div class="row"><button class="btn primary dvrun" type="button">'+btn+'</button><button class="btn dvclr" type="button">Clear</button></div><div class="dvout" aria-live="polite"></div>';
+ const ta=$('.dvin',b),out=$('.dvout',b);
+ $('.dvclr',b).onclick=()=>{ta.value='';out.innerHTML=''};
+ $('.dvrun',b).onclick=()=>{const v=ta.value;if(!v.trim()){notify('[warn] Paste some HTML first');return}
+  try{if(o.file){const n=(($('.dvfn',b).value||'page').trim().replace(/[^\w.-]+/g,'-')).replace(/(\.html?)?$/i,'.html'),u=URL.createObjectURL(new Blob([v],{type:'text/html'})),l=document.createElement('a');l.href=u;l.download=n;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);
+   render(out,{rows:[R('ok','Saved as '+n+' ('+new Blob([v]).size+' bytes)')]});notify('[ok] Download started');return}
+   if(o.ent){const dec=$('input[type=radio]:checked',b).value==='dec',na=$('.dvna',b).checked;let t;
+    if(dec){const e=document.createElement('textarea');e.innerHTML=v;t=e.value}else{t=v.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');if(na)t=t.replace(/[^\x00-\x7F]/g,c=>'&#'+c.codePointAt(0)+';')}
+    render(out,{text:t});return}
+   render(out,fn(v))}catch(e){notify('[err] '+e.message)}};return b}
+/* ---------- REGISTRY ---------- */
+function reg(p,g,name,desc,slug,el,ic){el.classList.add('tbox');el.dataset.slug=slug;tools.push({p,g,name,desc,slug,el,ic:ic||p})}
+(function(){
+ const pi=$('#panel-image'),IN=['Metadata Cleaner','Image Compressor','EXIF Photo Map','Video Metadata Extractor','Image Steganography'],ID=['Remove hidden data from photos','Reduce image file size','Map where photos were taken','Read video file details','Hide and reveal messages in images'];
+ let i=-1,box=null;$$(':scope > .card',pi).forEach(c=>{if(c.id==='cleanCard'&&box){box.appendChild(c);return}i++;box=document.createElement('div');pi.insertBefore(box,c);box.appendChild(c);reg('image','',IN[i],ID[i],slug(IN[i]),box,'image')});
+ const OD={myip:'See your public IP',ipdomain:'Look up an IP or domain',dns:'Check DNS records',whois:'Domain registration details',ssl:'Inspect SSL certificates',techdetect:'Detect website technologies',username:'Search a username across sites',email:'Check an email address',phone:'Analyse a phone number',social:'Analyse a public profile',wayback:'Find archived pages',reverse:'Reverse image search',speed:'Test connection speed',deepfake:'Check if an image looks AI-made'};
+ const OG={Network:['myip','ipdomain','dns','whois','ssl','speed'],Website:['techdetect','wayback'],'People and accounts':['username','email','phone','social'],Images:['reverse','deepfake']};
+ Object.keys(OG).forEach(g=>OG[g].forEach(k=>{const e=$('#panel-osint .tool[data-tool="'+k+'"]');if(!e)return;const n=$('h3',e).textContent.trim();reg('osint',g,n,OD[k],slug(n),e,'osint')}));
+ const UD={hash:'Create text and file hashes',enc:'Encode and decode text',pass:'Generate strong passwords',qr:'Create QR codes from text or URL',json:'Format and check JSON',col:'Pick and convert colors'},UK=['hash','enc','pass','qr','json','col'],UI=['hash','ent','key','qr','json','color'];
+ $$('#panel-utils .tool').forEach((e,j)=>{const n=$('h3',e).textContent.trim();reg('utils','',n,UD[UK[j]]||'',slug(n),e,UI[j])});
+ const pc=$('#panel-code'),w=document.createElement('div');while(pc.firstChild)w.appendChild(pc.firstChild);pc.appendChild(w);reg('code','','HTML Viewer','Edit and preview','html-viewer',w,'code');
+ DEV.forEach(a=>{const b=mkDev(a);pc.appendChild(b);reg('code','',a[1],a[2],a[0],b,a[3])})})();
+
+const NOTE={'my-ip':'Sends a request to ipwho.is.','ip-domain-lookup':'Sends what you enter to ipwho.is.','dns-records':'Sends the domain to Cloudflare.','whois':'Sends the domain to rdap.org.','ssl-certificate':'Sends the domain to crt.sh.','technology-detector':'Sends the web address to allorigins.win.','username-scanner':'Sends the username to many public sites.','email-recon':'Analysed in your browser. Outside links open other sites.','phone-recon':'Analysed in your browser. Outside links open other sites.','social-analyzer':'Sends the username to public sites such as GitHub and Reddit.','wayback':'Outside links open archive.org.','reverse-image':'Outside links open search engines with your image address.','speed-test':'Sends test traffic to Cloudflare.','exif-photo-map':'Photos are read in your browser. Map tiles load from OpenStreetMap, which can reveal the area you view.'};
+tools.forEach(t=>{const n=NOTE[t.slug];if(n)t.el.insertAdjacentHTML('afterbegin','<p class="notep">'+n+'</p>')});
+const ico=t=>sv(IC[t.ic]||IC.code);
+const item=t=>'<a class="ti" href="#/'+t.p+'/'+t.slug+'">'+ico(t)+'<b>'+esc(t.name)+'</b><span>'+esc(t.desc)+'</span></a>';
+const rowi=t=>'<a class="tr" href="#/'+t.p+'/'+t.slug+'"><b>'+esc(t.name)+'</b>'+sv(IC.chev)+'</a>';
+/* ---------- PANEL HEADERS ---------- */
+Object.keys(CATS).forEach(p=>{const pn=$('#panel-'+p),h=document.createElement('div');h.className='ph';
+ h.innerHTML='<h2>'+CATS[p][0]+'</h2><label class="srch">'+sv('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')+'<input type="search" aria-label="Search tools" placeholder="Search '+(p==='image'?'image ':'')+'tools..."></label>'+
+ (p==='image'?'<nav class="tnav" aria-label="Image tools"></nav>':'<div class="tlist"></div><div class="tback" hidden><a href="#/'+p+'">'+sv('<path d="M15 6l-6 6 6 6"/>')+CATS[p][0]+'</a></div>');
+ pn.insertBefore(h,pn.firstChild);
+ const fill=q=>{const L=tools.filter(t=>t.p===p&&(t.name+' '+t.desc).toLowerCase().includes(q));
+  if(p==='image'){$('.tnav',pn).innerHTML=L.map(t=>'<a href="#/image/'+t.slug+'" data-s="'+t.slug+'">'+esc(t.name)+'</a>').join('');mark(p,cur[p]);return}
+  const tl=$('.tlist',pn);if(p==='osint'){let o='';[...new Set(L.map(t=>t.g))].forEach(g=>{o+='<p class="gh">'+g+'</p>'+L.filter(t=>t.g===g).map(rowi).join('')});tl.innerHTML=o||'<p class="none">No tool found</p>'}
+  else tl.innerHTML=L.length?'<div class="tgrid">'+L.map(item).join('')+'</div>':'<p class="none">No tool found</p>'};
+ fill('');$('.srch input',pn).addEventListener('input',e=>fill(e.target.value.trim().toLowerCase()))});
+function mark(p,s){$$('#panel-'+p+' .tnav a').forEach(a=>a.classList.toggle('on',a.dataset.s===s))}
+function view(p,sub){const ts=tools.filter(t=>t.p===p);let c=ts.find(t=>t.slug===sub);if(!c&&p==='image')c=ts[0];cur[p]=c&&c.slug;
+ ts.forEach(t=>t.el.classList.toggle('thide',t!==c));const pn=$('#panel-'+p),tl=$('.tlist',pn),bk=$('.tback',pn);if(tl)tl.hidden=!!c;if(bk)bk.hidden=!c;
+ const sr=$('.srch',pn);if(sr&&p!=='image')sr.hidden=!!c;mark(p,cur[p])}
+/* ---------- HOME / ALL TOOLS ---------- */
+const home=$('#panel-home');home.innerHTML='<label class="srch big">'+sv('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')+'<input id="hq" type="search" aria-label="Search tools" placeholder="Search tools..."><a class="askb" href="#/argus">'+sv('<path d="M11 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>')+'Ask Argus</a></label><div id="hres" hidden></div><div id="hmain"><h2 class="sec">Explore Categories</h2><div class="cgrid">'+
+ Object.keys(CATS).map(p=>'<a class="ccard" href="#/'+p+'">'+sv(IC[p])+'<b>'+CATS[p][0]+'</b><span>'+CATS[p][1]+'</span><i>'+sv(IC.arrow)+'</i></a>').join('')+'</div><h2 class="sec">Popular Tools <a href="#/tools">View all '+sv('<path d="M5 12h14M13 6l6 6-6 6"/>')+'</a></h2><div id="hpop"></div></div>';
+['username-scanner','metadata-cleaner','qr-code-generator'].forEach(s=>{const t=tools.find(x=>x.slug===s);if(t)$('#hpop').insertAdjacentHTML('beforeend',rowi(t))});
+$('#hq').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase(),L=q?tools.filter(t=>(t.name+' '+t.desc).toLowerCase().includes(q)):[];$('#hres').hidden=!q;$('#hmain').hidden=!!q;$('#hres').innerHTML=L.length?L.map(rowi).join(''):'<p class="none">No tool found</p>'});
+$('#all').innerHTML=Object.keys(CATS).map(p=>'<h2 class="sec">'+CATS[p][0]+'</h2>'+tools.filter(t=>t.p===p).map(rowi).join('')).join('');
+/* ---------- ROUTER + HELPERS ---------- */
+const _sp=showPage;showPage=function(n,p){_sp(n,p);const a=String(n||'').split('/');if(CATS[a[0]])view(a[0],a[1]);else document.title='glsorun'};
+window.gotoToolEl=function(p,el){const t=tools.find(x=>x.p===p&&x.el.contains(el));showPage(t?p+'/'+t.slug:p)};
+/* ---------- ARGUS ---------- */
+(function(){const f=$('#argusPageFile'),at=$('#argusPageAttach'),im=$('#argusPageImg'),acc=f.getAttribute('accept');
+ im.addEventListener('click',()=>{f.setAttribute('accept','image/*');f.click()});at.addEventListener('click',()=>f.setAttribute('accept',acc),true);
+ const ti=$('#argusPageIn');if(ti)ti.addEventListener('input',()=>{ti.style.height='auto';ti.style.height=Math.min(ti.scrollHeight,140)+'px'})})();
+showPage((location.hash||'#/home').replace('#/',''),false);
+})();
+
 </script>
 </body>
 </html>
