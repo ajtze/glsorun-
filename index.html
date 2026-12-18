@@ -3,7 +3,7 @@
 <head>
 <link rel="manifest" href="manifest.json"><meta name="theme-color" content="#f4f5f7"><link rel="apple-touch-icon" href="icon-192.png">
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <title>glsorun — Privacy-first OSINT Toolkit</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -404,6 +404,37 @@ textarea.argus-in{flex:1 1 100%;order:-1;border:0!important;background:transpare
 .argus-note{font-size:12px;color:var(--muted);text-align:center;padding:8px 4px 0}
 .notep{font-size:13px;color:var(--muted);margin:0 0 12px}
 .argus-log:has(.argus-chips)>:first-child{align-self:stretch;text-align:center}.argus-log:has(.argus-chips)>:first-child *{text-align:center;font-size:inherit;font-weight:inherit}
+#menu{background:rgba(0,0,0,.38);padding:0;overflow:hidden;transform:none;transition:opacity .22s ease}
+.gl-sheet{margin:0 0 0 auto;width:min(82vw,380px);max-width:none;height:100%;min-height:0;overflow-y:auto;background:var(--glbg);padding:max(10px,env(safe-area-inset-top)) 18px max(16px,env(safe-area-inset-bottom));transform:translateX(100%);transition:transform .25s ease;box-shadow:-8px 0 30px rgba(0,0,0,.18)}
+#menu.open .gl-sheet{transform:none}
+body{padding-bottom:0}.gl-foot{padding:20px 0 28px}
+#osintSearch{display:none!important}
+.tbar{margin:2px 0 10px}.tbk{display:inline-flex;align-items:center;gap:4px;color:var(--text);text-decoration:none;font-size:16px;font-weight:500;padding:8px 8px 8px 0}.tbk .gi{width:22px;height:22px}
+.tnav{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
+.asec{margin-top:8px}.ash{display:flex;align-items:baseline;justify-content:space-between;margin:26px 2px 6px}.ash h2{font-size:20px}.ash span{font-size:13px;color:var(--muted)}
+.out{background:var(--fill);box-shadow:none;border-radius:14px}
+.out.rowed{background:transparent;padding:6px 0 0;max-height:none;overflow:visible;white-space:normal;font-family:inherit;font-size:15px;line-height:1.4}
+.rh{margin:20px 2px 4px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.rw{display:flex;align-items:center;gap:8px;padding:9px 2px}.rw>div{flex:1;min-width:0}.rw span{display:block;font-size:12px;color:var(--muted)}.rw b{display:block;font-weight:500;font-size:15.5px;overflow-wrap:anywhere}
+.rp{padding:6px 2px;color:var(--muted);font-size:14px}.cp{flex:none;width:36px;height:36px;border:0;background:transparent;color:var(--muted);border-radius:10px;display:grid;place-items:center;cursor:pointer}.cp:active{background:var(--fill)}
+.cp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rtool{display:inline-block;margin:14px 8px 0 0}.cpall,.argus-explain{display:inline-flex;margin-top:14px;padding:9px 14px;font-size:13px;font-weight:600;background:var(--fill)!important;color:var(--text);border:0;border-radius:10px;box-shadow:none!important;cursor:pointer}.rtool .cpall{margin-top:0}
+.pill{background:var(--fill)!important;color:var(--text)!important;box-shadow:none!important}
+.uname-summary .v.g,.uname-summary .v.r,.uname-summary .v.y,.uname-summary .v.b{color:var(--text)}.uname-summary .stat,.stat,.uname-card{box-shadow:none!important;background:var(--fill)!important}
+.uname-section .sh .cnt,.uname-section .sh .toggle{box-shadow:none!important;background:var(--fill)!important}
+/* argus */
+body.argus-on header.gl-top,body.argus-on .gl-foot{display:none}body.argus-on .wrap{padding:0;max-width:none}
+.argus-page{position:fixed;inset:0;height:100dvh;min-height:0;z-index:60;background:var(--bg);padding:0 12px;max-width:760px;margin:0 auto}
+.argus-head{gap:4px;padding:max(8px,env(safe-area-inset-top)) 0 8px}.argus-ttl select{border:0!important;background:transparent!important;box-shadow:none!important;padding:0 14px 0 0;font:inherit;font-size:13px;color:var(--muted);max-width:60vw;text-overflow:ellipsis;appearance:none;-webkit-appearance:none;border-radius:0}
+.argus-form{margin-bottom:max(8px,env(safe-area-inset-bottom))}.argus-note{padding-bottom:4px}
+.cb{margin:10px 0;border:1px solid var(--ln);border-radius:12px;overflow:hidden;max-width:100%}.cbh{display:flex;align-items:center;gap:6px;padding:6px 8px 6px 12px;background:var(--fill);font-size:12px;color:var(--muted)}.cbh span{flex:1}
+.cbh button{border:0;background:transparent;color:var(--text);font:inherit;font-size:12px;font-weight:600;padding:6px 8px;border-radius:8px;cursor:pointer}
+.cb pre{margin:0;padding:12px;overflow-x:auto;white-space:pre;font-size:12.5px;max-width:100%;background:transparent}
+#argusHist{position:fixed;inset:0;z-index:10001;background:rgba(0,0,0,.38);display:flex;align-items:flex-end}.hsheet{width:100%;max-width:560px;margin:0 auto;max-height:80dvh;overflow:auto;background:var(--glbg);border-radius:22px 22px 0 0;padding:16px 16px max(16px,env(safe-area-inset-bottom))}
+.hhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.hhead h2{font-size:20px}.hhead button,.hclr{border:0;background:var(--fill);color:var(--text);padding:8px 12px;border-radius:10px;font:inherit;font-size:13px;cursor:pointer}
+.hi{display:flex;align-items:center}.ho{flex:1;text-align:left;border:0;background:transparent;color:var(--text);padding:12px 2px;font:inherit;cursor:pointer}.ho b{display:block;font-weight:600;font-size:15px}.ho span{font-size:12px;color:var(--muted)}.hd{border:0;background:transparent;color:var(--muted);font-size:22px;padding:6px 10px;cursor:pointer}
+[hidden]{display:none!important}
+.cb{width:100%;box-sizing:border-box;min-width:70vw}
 </style>
 </head>
 <body>
@@ -425,9 +456,9 @@ textarea.argus-in{flex:1 1 100%;order:-1;border:0!important;background:transpare
 <section id="panel-home" class="panel"></section>
 <section id="panel-tools" class="panel"><div class="ph"><h2>All Tools</h2></div><div id="all"></div></section>
 <section id="panel-about" class="panel"><article><h2>About glsorun</h2><p>glsorun brings image tools, a code editor and developer tools, public-information research tools, everyday utilities and the Argus assistant into one simple place.</p><p>Some tools run entirely in your browser. Others use third-party services, which the Privacy Policy lists.</p></article></section>
-<section id="panel-privacy" class="panel"><article><h2>Privacy Policy</h2><p>Operator: glsorun, Jodhpur, Rajasthan, India. Last updated: 17 December 2026.</p><h3>Scope</h3><p>This policy covers the glsorun website and is written with reference to Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023, as their provisions apply.</p><h3>Information we handle</h3><p>Image, video and general utility tools are designed to process files in your browser. Online tools and Argus send what you enter to the services below. Those services and our host receive your IP address and request details. If you email us, we receive your address and message.</p><h3>Use and consent</h3><p>We use information only to run the feature you choose, deliver the site and answer requests. You may stop using a feature or write to us to withdraw consent. This does not undo earlier processing.</p><h3>Third-party services</h3><p><b>Hosting:</b> GitHub Pages (visit logs).<br><b>Argus:</b> Puter and its AI providers (messages, recent chat history, images and file text).<br><b>Lookups:</b> ipwho.is (IP address), Cloudflare (DNS and speed test), rdap.org and registries, crt.sh (domains), allorigins.win (web address).<br><b>Username tools:</b> GitHub, GitLab, Reddit, Dev.to, Codeberg, Chess.com, Lichess, Keybase, Hacker News, Wikipedia, npm, Roblox and others (username); Google (site icons).<br><b>Photo map:</b> OpenStreetMap (map areas, which can indicate where photos were taken).<br><b>Libraries:</b> cdnjs, jsDelivr, unpkg, Puter.<br>Outside links receive what the link contains, which may include an email, phone number or image address. Each service applies its own policy.</p><h3>Browser storage</h3><p>Your theme and acceptance of the Terms are saved in your browser, and site files may be cached for offline use. Clearing site data removes them. Our code has no advertising or analytics trackers; third parties may use their own storage.</p><h3>Retention and security</h3><p>We keep no database of tool inputs. Emails are kept only as long as needed for your request or legal duties. No internet service is completely secure. Do not send passwords, OTPs, identity numbers or financial details to Argus.</p><h3>Outside India</h3><p>Third-party services may process data outside India.</p><h3>Your rights</h3><p>Subject to applicable law, you may request access, correction or erasure, withdraw consent, nominate another person or raise a grievance. For data held by a third party, you may also need to contact it.</p><h3>Children</h3><p>The site is for people aged 18 or older. We do not knowingly collect children’s data. A parent or guardian may contact us.</p><h3>Changes and grievances</h3><p>We may update this policy and its date. Write to <a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a>. We aim to respond within 30 days.</p></article></section>
+<section id="panel-privacy" class="panel"><article><h2>Privacy Policy</h2><p>Operator: glsorun, Jodhpur, Rajasthan, India. Last updated: 17 December 2026.</p><h3>Scope</h3><p>This policy covers the glsorun website and is written with reference to Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023, as their provisions apply.</p><h3>Information we handle</h3><p>Image, video and general utility tools are designed to process files in your browser. Online tools and Argus send what you enter to the services below. Those services and our host receive your IP address and request details. If you email us, we receive your address and message.</p><h3>Use and consent</h3><p>We use information only to run the feature you choose, deliver the site and answer requests. You may stop using a feature or write to us to withdraw consent. This does not undo earlier processing.</p><h3>Third-party services</h3><p><b>Hosting:</b> GitHub Pages (visit logs).<br><b>Argus:</b> Puter and its AI providers (messages, recent chat history, images and file text).<br><b>Lookups:</b> ipwho.is (IP address), Cloudflare (DNS and speed test), rdap.org and registries, crt.sh (domains), allorigins.win (web address).<br><b>Username tools:</b> GitHub, GitLab, Reddit, Dev.to, Codeberg, Chess.com, Lichess, Keybase, Hacker News, Wikipedia, npm, Roblox and others (username); Google (site icons).<br><b>Photo map:</b> OpenStreetMap (map areas, which can indicate where photos were taken).<br><b>Libraries:</b> cdnjs, jsDelivr, unpkg, Puter.<br>Outside links receive what the link contains, which may include an email, phone number or image address. Each service applies its own policy.</p><h3>Browser storage</h3><p>Your theme, chosen AI model and Argus chat history are saved in your browser on your device only, and site files may be cached for offline use. You can delete chats with Clear all in Argus history. Clearing site data removes them. Our code has no advertising or analytics trackers; third parties may use their own storage.</p><h3>Retention and security</h3><p>We keep no database of tool inputs. Emails are kept only as long as needed for your request or legal duties. No internet service is completely secure. Do not send passwords, OTPs, identity numbers or financial details to Argus.</p><h3>Outside India</h3><p>Third-party services may process data outside India.</p><h3>Your rights</h3><p>Subject to applicable law, you may request access, correction or erasure, withdraw consent, nominate another person or raise a grievance. For data held by a third party, you may also need to contact it.</p><h3>Children</h3><p>The site is for people aged 18 or older. We do not knowingly collect children’s data. A parent or guardian may contact us.</p><h3>Changes and grievances</h3><p>We may update this policy and its date. Write to <a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a>. We aim to respond within 30 days.</p></article></section>
 <section id="panel-terms" class="panel"><article><h2>Terms &amp; Conditions</h2><p>Operator: glsorun, Jodhpur, Rajasthan, India. Last updated: 17 December 2026.</p><h3>Acceptance and eligibility</h3><p>By using the site you agree to these Terms. You must be at least 18 and able to enter a contract. If you do not agree, do not use the site.</p><h3>Services</h3><p>Image, code, OSINT and utility tools and an AI assistant. Features may change or become unavailable.</p><h3>Acceptable use</h3><p>Use the site only lawfully. Do not stalk, harass, threaten, dox, profile or impersonate anyone; access accounts or systems without permission; collect or publish personal data without a lawful basis; hide unlawful content or malware; use results to decide on employment, credit, housing or insurance; or disrupt the site or third-party services.</p><h3>Your responsibilities</h3><p>You must have the right to search or process other people’s information, and you are responsible for how you use results. Keep backups of your files.</p><h3>AI and accuracy</h3><p>Results may be incomplete or wrong. A matching username does not prove identity. The AI image detector gives hints only. Argus can make mistakes. Metadata removal and hiding or encryption features are not guaranteed complete or secure. Nothing here is professional advice.</p><h3>Third parties and ownership</h3><p>We do not control outside services. The glsorun name, design and original content belong to the operator; third-party material keeps its own licences. You keep rights in your files and code.</p><h3>Disclaimer and liability</h3><p>The site is provided “as is” and “as available”, without warranties, to the extent permitted by law. We are not liable for indirect loss, data loss, or loss from relying on results or third parties. Nothing limits rights or liability that cannot legally be limited.</p><h3>Indemnity</h3><p>To the extent permitted by law, you agree to compensate us for claims and reasonable costs caused by your unlawful use or breach.</p><h3>Suspension and changes</h3><p>We may restrict features to prevent misuse and may update these Terms. You may stop using the site at any time.</p><h3>Governing law</h3><p>Indian law applies. Contact us first so we can try to resolve a dispute within 30 days. Otherwise courts at Jodhpur, Rajasthan have jurisdiction, subject to your mandatory legal rights.</p><h3>Contact</h3><p><a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a></p></article></section>
-<section id="panel-support" class="panel"><article><h2>Support</h2><p>Email us at <a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a>. We aim to reply within 30 days.</p><h3>Frequently asked questions</h3><details><summary>A tool is not working</summary><p>Reload the page, check your internet connection, and try a different browser. If it still fails, send us a problem report.</p></details><details><summary>Are my files uploaded?</summary><p>Image, code and utility tools work in your browser. Argus and some lookup tools send what you enter to other services. See the <a href="#/privacy">Privacy Policy</a>.</p></details><details><summary>Is my Argus chat saved?</summary><p>No. Chats are not stored by glsorun and are cleared when you start a new chat or close the page.</p></details><details><summary>Can I use the tools on any person?</summary><p>Use them lawfully and only with the right to do so. See the <a href="#/terms">Terms</a>.</p></details><h3>Report a problem</h3><p><a class="btn primary" href="mailto:glsorun.support@gmail.com?subject=Problem%20report&amp;body=Tool%3A%0AWhat%20happened%3A%0ADevice%20and%20browser%3A%0A">Send a problem report</a></p><p>Please do not include passwords or OTPs.</p></article></section>
+<section id="panel-support" class="panel"><article><h2>Support</h2><p>Email us at <a href="mailto:glsorun.support@gmail.com">glsorun.support@gmail.com</a>. We aim to reply within 30 days.</p><h3>Frequently asked questions</h3><details><summary>A tool is not working</summary><p>Reload the page, check your internet connection, and try a different browser. If it still fails, send us a problem report.</p></details><details><summary>Are my files uploaded?</summary><p>Image, code and utility tools work in your browser. Argus and some lookup tools send what you enter to other services. See the <a href="#/privacy">Privacy Policy</a>.</p></details><details><summary>Is my Argus chat saved?</summary><p>Chats are saved only on your device, in your browser, and not on our servers. You can delete them from Argus history.</p></details><details><summary>Can I use the tools on any person?</summary><p>Use them lawfully and only with the right to do so. See the <a href="#/terms">Terms</a>.</p></details><h3>Report a problem</h3><p><a class="btn primary" href="mailto:glsorun.support@gmail.com?subject=Problem%20report&amp;body=Tool%3A%0AWhat%20happened%3A%0ADevice%20and%20browser%3A%0A">Send a problem report</a></p><p>Please do not include passwords or OTPs.</p></article></section>
 <section id="panel-image" class="panel active">
 
   <!-- Metadata Cleaner -->
@@ -936,7 +967,7 @@ textarea.argus-in{flex:1 1 100%;order:-1;border:0!important;background:transpare
 ============================================================ -->
 <section id="panel-argus" class="panel">
   <div class="argus-page">
-    <div class="argus-head"><div class="argus-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L12 4l8 16M8 14h8"/><circle cx="19" cy="5" r="1.2"/></svg></div><div class="argus-ttl"><b>Argus</b><span>AI Assistant</span></div><button class="argus-ib" id="argusPageClear" title="New chat" aria-label="New chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-6M18 3l3 3-9 9H9v-3z"/></svg></button></div>
+    <div class="argus-head"><button class="argus-ib" id="argusBack" type="button" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><div class="argus-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L12 4l8 16M8 14h8"/><circle cx="19" cy="5" r="1.2"/></svg></div><div class="argus-ttl"><b>Argus</b><select id="argusModel" aria-label="AI model"><option value="">Default model</option></select></div><button class="argus-ib" id="argusHistBtn" type="button" aria-label="History" title="History"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 108-8 8 8 0 00-6 2.7M4 5v4h4M12 8v4l3 2"/></svg></button><button class="argus-ib" id="argusPageClear" title="New chat" aria-label="New chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-6M18 3l3 3-9 9H9v-3z"/></svg></button></div>
     <div class="argus-log" id="argusPageLog" aria-live="polite"></div>
     <div class="argus-preview" id="argusPagePreview"></div>
     <div class="argus-form">
@@ -952,6 +983,7 @@ textarea.argus-in{flex:1 1 100%;order:-1;border:0!important;background:transpare
 
 </div>
 
+<div id="argusHist" hidden><div class="hsheet"><div class="hhead"><h2>History</h2><button id="hclose" type="button">Close</button></div><div id="hlist"></div><button class="hclr" id="hclear" type="button">Clear all</button></div></div>
 <div id="toasts" aria-live="polite" aria-atomic="false"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
@@ -2711,14 +2743,14 @@ Plain text, short lists, occasional **bold**.`;
 
   function fmt(t, streaming){
     let h=escapeHtml(t);
-    h=h.replace(/```(?:\w+)?\n?([\s\S]*?)```/g,(_,c)=>'<pre>'+c.replace(/\n$/,'')+'</pre>');
+    h=h.replace(/```(\w+)?\n?([\s\S]*?)```/g,(_,l,c)=>'<div class="cb" data-lang="'+(l||'')+'"><div class="cbh"><span>'+(l||'code')+'</span><button class="cbc" type="button">Copy</button><button class="cbd" type="button">Download</button></div><pre>'+c.replace(/\n$/,'')+'</pre></div>');
     h=h.replace(/`([^`\n]+)`/g,'<code>$1</code>');
     h=h.replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>');
     if(streaming) h=h.replace(/\[\[[^\]]*$/,'');
     h=h.replace(/\n?\[\[tool:(\w+)\]\]\n?/g,(m,k)=>TOOLS[k]?'\n<button class="argus-tool" type="button" data-tool="'+k+'">↗ Open '+TOOLS[k][2]+'</button>\n':'');
     return h.trim();
   }
-  function scroll(){ pageLog.scrollTop=pageLog.scrollHeight; }
+  let __lt='',__tq=0;function scroll(){ pageLog.scrollTop=pageLog.scrollHeight; }
   function addMsg(role, text, plain, imgSrc){
     const d=document.createElement('div');
     d.className='argus-m '+role;
@@ -2791,11 +2823,11 @@ Plain text, short lists, occasional **bold**.`;
     await loadPuter();
     let text='';
     try{
-      const resp=await puter.ai.chat(msgs,{stream:true});
+      const resp=await puter.ai.chat(msgs,Object.assign({stream:true},window.__argusModel?{model:window.__argusModel}:{}));
       for await(const part of resp){ if(part&&part.text){ text+=part.text; onChunk(text); } }
       if(text) return text;
     }catch(e){ if(text) return text; }
-    text=extract(await puter.ai.chat(msgs));
+    text=extract(await puter.ai.chat(msgs,window.__argusModel?{model:window.__argusModel}:{}));
     onChunk(text); return text;
   }
 
@@ -2874,7 +2906,7 @@ Plain text, short lists, occasional **bold**.`;
     addMsg('user', text || '(image)', true, imgSrc);
 
     // Build messages for API
-    const apiMsg=[{role:'system', content:SYSTEM}, ...history.slice(-12), {role:'user', content:userContent}];
+    const apiMsg=[{role:'system', content:SYSTEM+(window.__argusModelName?'\nYou are running on the model "'+window.__argusModelName+'". If asked which model you are, say that.':'\nYou do not know which underlying AI model you run on. Do not guess or name a company.')}, ...history.slice(-12), {role:'user', content:userContent}];
     history.push({role:'user', content:userContent});
 
     // Clear attachments
@@ -2883,10 +2915,10 @@ Plain text, short lists, occasional **bold**.`;
     const bubble=addMsg('bot','',true);
     bubble.innerHTML='<span class="spin"></span> Thinking…';
     try{
-      const reply=await ask(apiMsg, t=>{ bubble.innerHTML=fmt(t,true); scroll(); });
+      const reply=await ask(apiMsg, t=>{ __lt=t; if(!__tq) __tq=setTimeout(()=>{ __tq=0; bubble.innerHTML=fmt(__lt,true); scroll(); },160); });
       if(!reply.trim()) throw new Error('empty');
       history.push({role:'assistant', content:reply});
-      bubble.innerHTML=fmt(reply);
+      clearTimeout(__tq); __tq=0; bubble.innerHTML=fmt(reply); if(window.argusSave) window.argusSave(history);
     }catch(e){
       history.pop();
       bubble.classList.add('argus-err');
@@ -2905,6 +2937,8 @@ Plain text, short lists, occasional **bold**.`;
   });
   $('#argusPageClear').addEventListener('click',()=>{ if(busy) return; history=[]; greet(); });
 
+  window.__argusLoadPuter=loadPuter;
+  window.argusApi={set:h=>{history=h; pageLog.innerHTML=''; chipsEl=null; h.forEach(m=>{const t=typeof m.content==='string'?m.content:m.content.filter(c=>c.type==='text').map(c=>c.text).join('\n'); addMsg(m.role==='user'?'user':'bot',t,m.role==='user')}); scroll();}};
   greet();
 
   /* Explain with Argus buttons under tool outputs */
@@ -2922,7 +2956,7 @@ Plain text, short lists, occasional **bold**.`;
       const clone=out.cloneNode(true);
       clone.querySelectorAll('.argus-explain').forEach(x=>x.remove());
       clone.querySelectorAll('br').forEach(x=>x.replaceWith('\n'));
-      const txt=(clone.textContent||'').replace(/\n{3,}/g,'\n\n').trim().slice(0,3500);
+      const txt=((out.querySelector('.rw')&&out.dataset.plain)||clone.textContent||'').replace(/\n{3,}/g,'\n\n').trim().slice(0,3500);
       showPage('argus');
       send('Explain this result in plain language: what does it mean, and is anything worth attention or suspicious?\n\n'+txt, 'Explain this result');
     });
@@ -3085,7 +3119,7 @@ function reg(p,g,name,desc,slug,el,ic){el.classList.add('tbox');el.dataset.slug=
  let i=-1,box=null;$$(':scope > .card',pi).forEach(c=>{if(c.id==='cleanCard'&&box){box.appendChild(c);return}i++;box=document.createElement('div');pi.insertBefore(box,c);box.appendChild(c);reg('image','',IN[i],ID[i],slug(IN[i]),box,'image')});
  const OD={myip:'See your public IP',ipdomain:'Look up an IP or domain',dns:'Check DNS records',whois:'Domain registration details',ssl:'Inspect SSL certificates',techdetect:'Detect website technologies',username:'Search a username across sites',email:'Check an email address',phone:'Analyse a phone number',social:'Analyse a public profile',wayback:'Find archived pages',reverse:'Reverse image search',speed:'Test connection speed',deepfake:'Check if an image looks AI-made'};
  const OG={Network:['myip','ipdomain','dns','whois','ssl','speed'],Website:['techdetect','wayback'],'People and accounts':['username','email','phone','social'],Images:['reverse','deepfake']};
- Object.keys(OG).forEach(g=>OG[g].forEach(k=>{const e=$('#panel-osint .tool[data-tool="'+k+'"]');if(!e)return;const n=$('h3',e).textContent.trim();reg('osint',g,n,OD[k],slug(n),e,'osint')}));
+ Object.keys(OG).forEach(g=>OG[g].forEach(k=>{const e=$('#panel-osint .tool[data-tool="'+k+'"]');if(!e)return;const n=$('h3',e).textContent.trim();const SN={myip:'My IP',whois:'WHOIS Lookup',ssl:'SSL Certificate',speed:'Speed Test'},nn=SN[k]||n;reg('osint',g,nn,OD[k],slug(nn),e,'osint')}));
  const UD={hash:'Create text and file hashes',enc:'Encode and decode text',pass:'Generate strong passwords',qr:'Create QR codes from text or URL',json:'Format and check JSON',col:'Pick and convert colors'},UK=['hash','enc','pass','qr','json','col'],UI=['hash','ent','key','qr','json','color'];
  $$('#panel-utils .tool').forEach((e,j)=>{const n=$('h3',e).textContent.trim();reg('utils','',n,UD[UK[j]]||'',slug(n),e,UI[j])});
  const pc=$('#panel-code'),w=document.createElement('div');while(pc.firstChild)w.appendChild(pc.firstChild);pc.appendChild(w);reg('code','','HTML Viewer','Edit and preview','html-viewer',w,'code');
@@ -3097,25 +3131,32 @@ const ico=t=>sv(IC[t.ic]||IC.code);
 const item=t=>'<a class="ti" href="#/'+t.p+'/'+t.slug+'">'+ico(t)+'<b>'+esc(t.name)+'</b><span>'+esc(t.desc)+'</span></a>';
 const rowi=t=>'<a class="tr" href="#/'+t.p+'/'+t.slug+'"><b>'+esc(t.name)+'</b>'+sv(IC.chev)+'</a>';
 /* ---------- PANEL HEADERS ---------- */
+const SRCH=sv('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>');
 Object.keys(CATS).forEach(p=>{const pn=$('#panel-'+p),h=document.createElement('div');h.className='ph';
- h.innerHTML='<h2>'+CATS[p][0]+'</h2><label class="srch">'+sv('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')+'<input type="search" aria-label="Search tools" placeholder="Search '+(p==='image'?'image ':'')+'tools..."></label>'+
- (p==='image'?'<nav class="tnav" aria-label="Image tools"></nav>':'<div class="tlist"></div><div class="tback" hidden><a href="#/'+p+'">'+sv('<path d="M15 6l-6 6 6 6"/>')+CATS[p][0]+'</a></div>');
- pn.insertBefore(h,pn.firstChild);
+ h.innerHTML='<h2>'+CATS[p][0]+'</h2>'+(p==='image'?'<nav class="tnav" aria-label="Image tools"></nav>':'<label class="srch">'+SRCH+'<input type="search" aria-label="Search tools" placeholder="Search tools..."></label><div class="tlist"></div>');
+ const bar=document.createElement('div');bar.className='tbar';bar.hidden=true;bar.innerHTML='<a class="tbk" href="'+(p==='image'?'#/home':'#/'+p)+'">'+sv('<path d="M15 6l-6 6 6 6"/>')+'<span>Back</span></a>';
+ pn.insertBefore(h,pn.firstChild);pn.insertBefore(bar,pn.firstChild);
  const fill=q=>{const L=tools.filter(t=>t.p===p&&(t.name+' '+t.desc).toLowerCase().includes(q));
   if(p==='image'){$('.tnav',pn).innerHTML=L.map(t=>'<a href="#/image/'+t.slug+'" data-s="'+t.slug+'">'+esc(t.name)+'</a>').join('');mark(p,cur[p]);return}
   const tl=$('.tlist',pn);if(p==='osint'){let o='';[...new Set(L.map(t=>t.g))].forEach(g=>{o+='<p class="gh">'+g+'</p>'+L.filter(t=>t.g===g).map(rowi).join('')});tl.innerHTML=o||'<p class="none">No tool found</p>'}
   else tl.innerHTML=L.length?'<div class="tgrid">'+L.map(item).join('')+'</div>':'<p class="none">No tool found</p>'};
- fill('');$('.srch input',pn).addEventListener('input',e=>fill(e.target.value.trim().toLowerCase()))});
+ fill('');const si=$('.srch input',pn);if(si)si.addEventListener('input',e=>fill(e.target.value.trim().toLowerCase()))});
 function mark(p,s){$$('#panel-'+p+' .tnav a').forEach(a=>a.classList.toggle('on',a.dataset.s===s))}
 function view(p,sub){const ts=tools.filter(t=>t.p===p);let c=ts.find(t=>t.slug===sub);if(!c&&p==='image')c=ts[0];cur[p]=c&&c.slug;
- ts.forEach(t=>t.el.classList.toggle('thide',t!==c));const pn=$('#panel-'+p),tl=$('.tlist',pn),bk=$('.tback',pn);if(tl)tl.hidden=!!c;if(bk)bk.hidden=!c;
- const sr=$('.srch',pn);if(sr&&p!=='image')sr.hidden=!!c;mark(p,cur[p])}
+ ts.forEach(t=>t.el.classList.toggle('thide',t!==c));const pn=$('#panel-'+p),ph=$('.ph',pn),bar=$('.tbar',pn);
+ if(p==='image'){bar.hidden=false}else{bar.hidden=!c;ph.hidden=!!c}mark(p,cur[p])}
 /* ---------- HOME / ALL TOOLS ---------- */
 const home=$('#panel-home');home.innerHTML='<label class="srch big">'+sv('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')+'<input id="hq" type="search" aria-label="Search tools" placeholder="Search tools..."><a class="askb" href="#/argus">'+sv('<path d="M11 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>')+'Ask Argus</a></label><div id="hres" hidden></div><div id="hmain"><h2 class="sec">Explore Categories</h2><div class="cgrid">'+
  Object.keys(CATS).map(p=>'<a class="ccard" href="#/'+p+'">'+sv(IC[p])+'<b>'+CATS[p][0]+'</b><span>'+CATS[p][1]+'</span><i>'+sv(IC.arrow)+'</i></a>').join('')+'</div><h2 class="sec">Popular Tools <a href="#/tools">View all '+sv('<path d="M5 12h14M13 6l6 6-6 6"/>')+'</a></h2><div id="hpop"></div></div>';
 ['username-scanner','metadata-cleaner','qr-code-generator'].forEach(s=>{const t=tools.find(x=>x.slug===s);if(t)$('#hpop').insertAdjacentHTML('beforeend',rowi(t))});
 $('#hq').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase(),L=q?tools.filter(t=>(t.name+' '+t.desc).toLowerCase().includes(q)):[];$('#hres').hidden=!q;$('#hmain').hidden=!!q;$('#hres').innerHTML=L.length?L.map(rowi).join(''):'<p class="none">No tool found</p>'});
-$('#all').innerHTML=Object.keys(CATS).map(p=>'<h2 class="sec">'+CATS[p][0]+'</h2>'+tools.filter(t=>t.p===p).map(rowi).join('')).join('');
+(function(){const el=$('#all');el.innerHTML='<label class="srch">'+SRCH+'<input id="aq" type="search" aria-label="Search tools" placeholder="Search tools..."></label><nav class="tnav" id="ajump">'+Object.keys(CATS).map(p=>'<a href="#" data-j="'+p+'">'+CATS[p][0]+'</a>').join('')+'</nav><div id="alist"></div>';
+ const draw=q=>{let o='';Object.keys(CATS).forEach(p=>{const L=tools.filter(t=>t.p===p&&(t.name+' '+t.desc).toLowerCase().includes(q));if(!L.length)return;
+  o+='<section id="all-'+p+'" class="asec"><div class="ash"><h2>'+CATS[p][0]+'</h2><span>'+L.length+' tools</span></div>';
+  if(p==='osint')[...new Set(L.map(t=>t.g))].forEach(g=>{o+='<p class="gh">'+g+'</p><div class="tgrid">'+L.filter(t=>t.g===g).map(item).join('')+'</div>'});else o+='<div class="tgrid">'+L.map(item).join('')+'</div>';o+='</section>'});
+  $('#alist').innerHTML=o||'<p class="none">No tool found</p>'};
+ draw('');$('#aq').addEventListener('input',e=>draw(e.target.value.trim().toLowerCase()));
+ $('#ajump').addEventListener('click',e=>{const a=e.target.closest('a[data-j]');if(!a)return;e.preventDefault();const s=$('#all-'+a.dataset.j);if(s)s.scrollIntoView({behavior:'smooth',block:'start'})})})();
 /* ---------- ROUTER + HELPERS ---------- */
 const _sp=showPage;showPage=function(n,p){_sp(n,p);const a=String(n||'').split('/');if(CATS[a[0]])view(a[0],a[1]);else document.title='glsorun'};
 window.gotoToolEl=function(p,el){const t=tools.find(x=>x.p===p&&x.el.contains(el));showPage(t?p+'/'+t.slug:p)};
@@ -3123,6 +3164,77 @@ window.gotoToolEl=function(p,el){const t=tools.find(x=>x.p===p&&x.el.contains(el
 (function(){const f=$('#argusPageFile'),at=$('#argusPageAttach'),im=$('#argusPageImg'),acc=f.getAttribute('accept');
  im.addEventListener('click',()=>{f.setAttribute('accept','image/*');f.click()});at.addEventListener('click',()=>f.setAttribute('accept',acc),true);
  const ti=$('#argusPageIn');if(ti)ti.addEventListener('input',()=>{ti.style.height='auto';ti.style.height=Math.min(ti.scrollHeight,140)+'px'})})();
+showPage((location.hash||'#/home').replace('#/',''),false);
+})();
+
+</script>
+<script>
+(function(){
+const $=(s,r)=>(r||document).querySelector(s),$$=(s,r)=>[...(r||document).querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const note=m=>window.toast&&window.toast(m);
+const copy=async(t,ok)=>{try{await navigator.clipboard.writeText(t);note('[ok] '+(ok||'Copied'))}catch(e){note('[err] Copy failed')}};
+/* menu drawer: tap outside or swipe right */
+const mn=$('#menu');mn.addEventListener('click',e=>{if(e.target===mn)menuClose()});
+let sx=null;mn.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+mn.addEventListener('touchend',e=>{if(sx!=null&&e.changedTouches[0].clientX-sx>70)menuClose();sx=null},{passive:true});
+/* argus full screen */
+const _sp3=showPage;showPage=function(n,p){_sp3(n,p);document.body.classList.toggle('argus-on',String(n||'').split('/')[0]==='argus')};
+/* results as rows */
+const OK=new Set(['SPAN','B','I','BR','CODE','STRONG','EM','SMALL']);
+const CPY='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h9"/></svg>';
+let mo;
+function rowify(el){if(el._ig||!el.classList.contains('show')||el.querySelector('.spin,.err'))return;
+ const ex=el.querySelector('.argus-explain');
+ if([...el.querySelectorAll('*')].some(n=>n!==ex&&!(ex&&ex.contains(n))&&(!OK.has(n.tagName))))return;
+ const c=el.cloneNode(true);c.querySelectorAll('.argus-explain').forEach(x=>x.remove());c.querySelectorAll('br').forEach(b=>b.replaceWith('\n'));
+ const txt=c.textContent;if(txt.trim().length<8||!/\w:\s/.test(txt))return;
+ let h='',n=0;
+ txt.split('\n').forEach(l=>{l=l.trim();if(!l)return;let m;
+  if((m=l.match(/^[—–-]{2,}\s*(.+?)\s*[—–-]{2,}$/)))h+='<div class="rh">'+esc(m[1])+'</div>';
+  else if((m=l.match(/^([^:]{1,42}):\s+(.*)$/))){const v=m[2].trim();if(!v||/^[—–-]$/.test(v))return;n++;h+='<div class="rw"><div><span>'+esc(m[1])+'</span><b>'+esc(v)+'</b></div><button class="cp" type="button" aria-label="Copy value">'+CPY+'</button></div>'}
+  else h+='<div class="rp">'+esc(l)+'</div>'});
+ if(!n)return;
+ el._ig=true;el.dataset.plain=txt.trim();el.classList.add('rowed');
+ el.innerHTML=h+'<div class="rtool"><button class="cpall" type="button">Copy all</button></div>';if(ex)el.appendChild(ex);
+ mo.takeRecords();setTimeout(()=>{el._ig=false},0)}
+mo=new MutationObserver(r=>{new Set(r.map(x=>(x.target.closest?x.target:x.target.parentElement).closest('.out')).filter(Boolean)).forEach(e=>{clearTimeout(e._t);e._t=setTimeout(()=>rowify(e),200)})});
+$$('.out').forEach(e=>mo.observe(e,{childList:true,attributes:true,attributeFilter:['class']}));
+document.addEventListener('click',e=>{
+ const cp=e.target.closest('.cp');if(cp){copy(cp.closest('.rw').querySelector('b').textContent);return}
+ const ca=e.target.closest('.cpall');if(ca){copy(ca.closest('.out').dataset.plain||'','Copied all');return}
+ const cb=e.target.closest('.cbc');if(cb){copy(cb.closest('.cb').querySelector('pre').textContent);return}
+ const dl=e.target.closest('.cbd');if(dl){const b=dl.closest('.cb'),l=(b.dataset.lang||'').toLowerCase(),X={html:'html',js:'js',javascript:'js',css:'css',py:'py',python:'py',json:'json',ts:'ts',sh:'sh',bash:'sh',md:'md',xml:'xml'},n='argus-code.'+(X[l]||'txt'),u=URL.createObjectURL(new Blob([b.querySelector('pre').textContent],{type:'text/plain'})),a=document.createElement('a');a.href=u;a.download=n;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);note('[ok] Download started')}});
+/* argus history */
+const KEY='glsorun_chats',MK='glsorun_model';
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}};
+const store=a=>{try{localStorage.setItem(KEY,JSON.stringify(a.slice(0,30)))}catch(e){note('[warn] Could not save chat history')}};
+window.__cid=null;
+window.argusSave=h=>{const m=h.map(x=>({r:x.role,t:typeof x.content==='string'?x.content:x.content.filter(c=>c.type==='text').map(c=>c.text).join('\n')})).filter(x=>x.t);if(!m.length)return;
+ const a=load();let c=a.find(x=>x.id===window.__cid);if(c)a.splice(a.indexOf(c),1);else c={id:window.__cid='c'+Date.now(),title:(m.find(x=>x.r==='user')||m[0]).t.replace(/\s+/g,' ').slice(0,48)};c.t=Date.now();c.m=m;a.unshift(c);store(a)};
+const hs=$('#argusHist');
+function drawHist(){const a=load();$('#hlist').innerHTML=a.length?a.map(c=>'<div class="hi" data-id="'+c.id+'"><button class="ho" type="button"><b>'+esc(c.title)+'</b><span>'+new Date(c.t).toLocaleDateString()+'</span></button><button class="hd" type="button" aria-label="Delete chat">&times;</button></div>').join(''):'<p class="none">No saved chats yet. They are saved only on this device.</p>'}
+$('#argusHistBtn').addEventListener('click',()=>{drawHist();hs.hidden=false});
+$('#hclose').addEventListener('click',()=>hs.hidden=true);hs.addEventListener('click',e=>{if(e.target===hs)hs.hidden=true});
+$('#hclear').addEventListener('click',()=>{try{localStorage.removeItem(KEY)}catch(e){}drawHist();note('[ok] History cleared')});
+$('#hlist').addEventListener('click',e=>{const it=e.target.closest('.hi');if(!it)return;const a=load(),c=a.find(x=>x.id===it.dataset.id);if(!c)return;
+ if(e.target.closest('.hd')){store(a.filter(x=>x!==c));drawHist();return}
+ window.__cid=c.id;window.argusApi.set(c.m.map(x=>({role:x.r,content:x.t})));hs.hidden=true});
+$('#argusPageClear').addEventListener('click',()=>{window.__cid=null},true);
+$('#argusBack').addEventListener('click',()=>showPage('home'));
+/* argus model */
+const sel=$('#argusModel');
+function setModel(v,n){window.__argusModel=v||'';window.__argusModelName=n||'';try{localStorage.setItem(MK,JSON.stringify({v:v,n:n}))}catch(e){}}
+try{const s=JSON.parse(localStorage.getItem(MK));if(s&&s.v){setModel(s.v,s.n);sel.insertAdjacentHTML('beforeend','<option value="'+esc(s.v)+'" selected>'+esc(s.n)+'</option>')}}catch(e){}
+let filled=0;
+async function fillModels(){if(filled)return;filled=1;try{await window.__argusLoadPuter();let m=await puter.ai.listModels();if(!Array.isArray(m))m=[].concat(...Object.values(m));
+ const fam=[/claude.*sonnet/i,/claude.*haiku/i,/claude.*opus/i,/gpt-?5/i,/gemini/i,/deepseek/i],seen=new Set(),cur=sel.value;
+ const pick=fam.map(r=>m.find(x=>r.test(x.name||x.id||'')&&!seen.has(x.id))).filter(Boolean).map(x=>{seen.add(x.id);return x});
+ sel.innerHTML='<option value="">Default model</option>'+pick.map(x=>'<option value="'+esc(x.puterId||x.id)+'">'+esc(x.name||x.id)+'</option>').join('');
+ if(cur&&![...sel.options].some(o=>o.value===cur))sel.insertAdjacentHTML('beforeend','<option value="'+esc(cur)+'">'+esc(window.__argusModelName||cur)+'</option>');sel.value=cur}
+ catch(e){filled=0;note('[warn] Could not load the model list')}}
+['focus','pointerdown'].forEach(ev=>sel.addEventListener(ev,fillModels,{once:true}));
+sel.addEventListener('change',()=>setModel(sel.value,sel.options[sel.selectedIndex].textContent));
 showPage((location.hash||'#/home').replace('#/',''),false);
 })();
 
